@@ -1,0 +1,13 @@
+{
+  "case": "simulated satellite-link capture",
+  "frames": [
+    {
+      "protocol": "UDP",
+      "payload_b64": "aGVhcnRiZWF0"
+    },
+    {
+      "protocol": "HTTP",
+      "payload_b64": "R0VUIC9tYWludGVuYW5jZS9zdGF0dXMgSFRUUC8xLjENCkhvc3Q6IGZpZWxkLXRlc3QNCkF1dGhvcml6YXRpb246IGZpZWxkLWFjY2Vzcy10b2tlbjpXSU5ETUlMTC03DQoNCg=="
+    }
+  ]
+}

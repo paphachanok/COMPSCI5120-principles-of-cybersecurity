@@ -1,0 +1,6 @@
+{
+  "partial_iv": 8,
+  "outer_options": { "uri_path": "/actuators/maintenance" },
+  "inner_b64": "eyJtZXRob2QiOiJQT1NUIiwicGF5bG9hZCI6eyJyZXF1ZXN0IjoiZGlhZ25vc3RpYyJ9fQ==",
+  "tag": "fac2d6b105df56b3fdd976ce74bc04b5c2eabc1b03259dc2faaa130b46b243d5"
+}

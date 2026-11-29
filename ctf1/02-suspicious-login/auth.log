@@ -1,0 +1,900 @@
+Oct 06 08:01:17 teaching-srv sshd[4220]: Connection from 10.42.8.58 port 45585 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:01:19 teaching-srv sshd[4220]: Accepted password for charlie from 10.42.8.58 port 45585 ssh2
+Oct 06 08:01:20 teaching-srv sshd[4220]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 08:03:52 teaching-srv sshd[4118]: Connection from 10.42.8.21 port 53232 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:03:54 teaching-srv sshd[4118]: Accepted publickey for alice from 10.42.8.21 port 53232 ssh2: ED25519 SHA256:akr/EJMtH9zCWV0BlT+UkZqgIiZiV37qzYVkKOhfZF0
+Oct 06 08:03:55 teaching-srv sshd[4118]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Oct 06 08:05:17 teaching-srv sshd[4460]: Connection from 192.0.2.24 port 56750 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:05:19 teaching-srv sshd[4460]: Accepted publickey for diana from 192.0.2.24 port 56750 ssh2: ED25519 SHA256:3S4wUG+hXYH2AYlDDHFmqbj547eijtB7XOEOocjamMr
+Oct 06 08:05:20 teaching-srv sshd[4460]: pam_unix(sshd:session): session opened for user diana(uid=1004) by (uid=0)
+Oct 06 08:08:03 teaching-srv sshd[4220]: Received disconnect from 10.42.8.58 port 45585:11: disconnected by user
+Oct 06 08:08:03 teaching-srv sshd[4220]: Disconnected from user charlie 10.42.8.58 port 45585
+Oct 06 08:08:04 teaching-srv sshd[4220]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 08:09:35 teaching-srv sshd[4334]: Connection from 192.0.2.81 port 56082 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:09:37 teaching-srv sshd[4334]: Accepted publickey for backup from 192.0.2.81 port 56082 ssh2: ED25519 SHA256:85aWkB2Az/QveAbL6Ua6EaBL6fLj0tLS1Xx0zgIyNnc
+Oct 06 08:09:38 teaching-srv sshd[4334]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 08:10:21 teaching-srv sshd[4460]: Received disconnect from 192.0.2.24 port 56750:11: disconnected by user
+Oct 06 08:10:21 teaching-srv sshd[4460]: Disconnected from user diana 192.0.2.24 port 56750
+Oct 06 08:10:22 teaching-srv sshd[4460]: pam_unix(sshd:session): session closed for user diana
+Oct 06 08:12:26 teaching-srv sshd[4334]: Received disconnect from 192.0.2.81 port 56082:11: disconnected by user
+Oct 06 08:12:26 teaching-srv sshd[4334]: Disconnected from user backup 192.0.2.81 port 56082
+Oct 06 08:12:27 teaching-srv sshd[4334]: pam_unix(sshd:session): session closed for user backup
+Oct 06 08:12:34 teaching-srv sshd[4118]: Received disconnect from 10.42.8.21 port 53232:11: disconnected by user
+Oct 06 08:12:34 teaching-srv sshd[4118]: Disconnected from user alice 10.42.8.21 port 53232
+Oct 06 08:12:35 teaching-srv sshd[4118]: pam_unix(sshd:session): session closed for user alice
+Oct 06 08:15:12 teaching-srv sshd[4316]: Connection from 10.42.8.31 port 58340 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:15:14 teaching-srv sshd[4316]: Accepted publickey for grace from 10.42.8.31 port 58340 ssh2: ED25519 SHA256:1Y5LMyvikIBhFKTxVetPOccXfOA5xZYoKjdJdQW+R8o
+Oct 06 08:15:15 teaching-srv sshd[4316]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 08:17:56 teaching-srv sshd[4307]: Connection from 10.42.8.26 port 57737 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:17:58 teaching-srv sshd[4307]: Accepted publickey for fraser from 10.42.8.26 port 57737 ssh2: ED25519 SHA256:uC9jvOgY+j0QsDrtvtM156tX5FqdHMiKPxc9HyIIBEq
+Oct 06 08:17:59 teaching-srv sshd[4307]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 08:20:34 teaching-srv sshd[4316]: Received disconnect from 10.42.8.31 port 58340:11: disconnected by user
+Oct 06 08:20:34 teaching-srv sshd[4316]: Disconnected from user grace 10.42.8.31 port 58340
+Oct 06 08:20:35 teaching-srv sshd[4316]: pam_unix(sshd:session): session closed for user grace
+Oct 06 08:21:30 teaching-srv sshd[4115]: Connection from 192.0.2.24 port 36032 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:21:32 teaching-srv sshd[4115]: Accepted publickey for eva from 192.0.2.24 port 36032 ssh2: ED25519 SHA256:D2hYwjjgagq99PgKmkDJhOuuKor2J8iR2VQq73StO6t
+Oct 06 08:21:33 teaching-srv sshd[4115]: pam_unix(sshd:session): session opened for user eva(uid=1005) by (uid=0)
+Oct 06 08:23:07 teaching-srv sshd[4307]: Received disconnect from 10.42.8.26 port 57737:11: disconnected by user
+Oct 06 08:23:07 teaching-srv sshd[4307]: Disconnected from user fraser 10.42.8.26 port 57737
+Oct 06 08:23:08 teaching-srv sshd[4307]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 08:24:49 teaching-srv sshd[4115]: Received disconnect from 192.0.2.24 port 36032:11: disconnected by user
+Oct 06 08:24:49 teaching-srv sshd[4115]: Disconnected from user eva 192.0.2.24 port 36032
+Oct 06 08:24:50 teaching-srv sshd[4115]: pam_unix(sshd:session): session closed for user eva
+Oct 06 08:33:54 teaching-srv sshd[4277]: Connection from 10.42.8.17 port 51563 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:33:56 teaching-srv sshd[4277]: Accepted password for fraser from 10.42.8.17 port 51563 ssh2
+Oct 06 08:33:57 teaching-srv sshd[4277]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 08:33:59 teaching-srv sshd[4454]: Connection from 10.42.8.77 port 38210 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:34:01 teaching-srv sshd[4454]: Accepted publickey for charlie from 10.42.8.77 port 38210 ssh2: ED25519 SHA256:kpNIciudWDf0lhjZ9iG04k0jdV9WHcI0hPacrC/MJri
+Oct 06 08:34:02 teaching-srv sshd[4454]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 08:34:19 teaching-srv sshd[4244]: Connection from 10.42.8.77 port 48522 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:34:21 teaching-srv sshd[4244]: Accepted publickey for grace from 10.42.8.77 port 48522 ssh2: ED25519 SHA256:1Y5LMyvikIBhFKTxVetPOccXfOA5xZYoKjdJdQW+R8o
+Oct 06 08:34:22 teaching-srv sshd[4244]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 08:36:08 teaching-srv sshd[4277]: Received disconnect from 10.42.8.17 port 51563:11: disconnected by user
+Oct 06 08:36:08 teaching-srv sshd[4277]: Disconnected from user fraser 10.42.8.17 port 51563
+Oct 06 08:36:09 teaching-srv sshd[4277]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 08:36:15 teaching-srv sshd[4454]: Received disconnect from 10.42.8.77 port 38210:11: disconnected by user
+Oct 06 08:36:15 teaching-srv sshd[4454]: Disconnected from user charlie 10.42.8.77 port 38210
+Oct 06 08:36:16 teaching-srv sshd[4454]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 08:38:08 teaching-srv sshd[4244]: Received disconnect from 10.42.8.77 port 48522:11: disconnected by user
+Oct 06 08:38:08 teaching-srv sshd[4244]: Disconnected from user grace 10.42.8.77 port 48522
+Oct 06 08:38:09 teaching-srv sshd[4244]: pam_unix(sshd:session): session closed for user grace
+Oct 06 08:38:24 teaching-srv sshd[4247]: Connection from 10.42.8.58 port 49056 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:38:26 teaching-srv sshd[4247]: Accepted password for eva from 10.42.8.58 port 49056 ssh2
+Oct 06 08:38:27 teaching-srv sshd[4247]: pam_unix(sshd:session): session opened for user eva(uid=1005) by (uid=0)
+Oct 06 08:40:39 teaching-srv sshd[4130]: Connection from 10.42.8.12 port 45757 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:40:41 teaching-srv sshd[4130]: Failed password for diana from 10.42.8.12 port 45757 ssh2
+Oct 06 08:40:50 teaching-srv sshd[4130]: Accepted password for diana from 10.42.8.12 port 45757 ssh2
+Oct 06 08:40:51 teaching-srv sshd[4130]: pam_unix(sshd:session): session opened for user diana(uid=1004) by (uid=0)
+Oct 06 08:44:05 teaching-srv sshd[4247]: Received disconnect from 10.42.8.58 port 49056:11: disconnected by user
+Oct 06 08:44:05 teaching-srv sshd[4247]: Disconnected from user eva 10.42.8.58 port 49056
+Oct 06 08:44:06 teaching-srv sshd[4247]: pam_unix(sshd:session): session closed for user eva
+Oct 06 08:45:35 teaching-srv sshd[4232]: Connection from 198.51.100.42 port 35651 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:45:37 teaching-srv sshd[4232]: Accepted publickey for lecturer from 198.51.100.42 port 35651 ssh2: ED25519 SHA256:Oq1P0g4ZpuO87W9D9NHGddGUqmguapJ9RruZL/EbQcv
+Oct 06 08:45:38 teaching-srv sshd[4232]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 08:46:00 teaching-srv sshd[4130]: Received disconnect from 10.42.8.12 port 45757:11: disconnected by user
+Oct 06 08:46:00 teaching-srv sshd[4130]: Disconnected from user diana 10.42.8.12 port 45757
+Oct 06 08:46:01 teaching-srv sshd[4130]: pam_unix(sshd:session): session closed for user diana
+Oct 06 08:47:55 teaching-srv sshd[4292]: Connection from 10.42.8.89 port 54209 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:47:57 teaching-srv sshd[4292]: Accepted publickey for backup from 10.42.8.89 port 54209 ssh2: ED25519 SHA256:85aWkB2Az/QveAbL6Ua6EaBL6fLj0tLS1Xx0zgIyNnc
+Oct 06 08:47:58 teaching-srv sshd[4292]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 08:53:58 teaching-srv sshd[4232]: Received disconnect from 198.51.100.42 port 35651:11: disconnected by user
+Oct 06 08:53:58 teaching-srv sshd[4232]: Disconnected from user lecturer 198.51.100.42 port 35651
+Oct 06 08:53:59 teaching-srv sshd[4232]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 08:54:12 teaching-srv sshd[4445]: Connection from 198.51.100.42 port 55421 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:54:14 teaching-srv sshd[4445]: Accepted publickey for alice from 198.51.100.42 port 55421 ssh2: ED25519 SHA256:akr/EJMtH9zCWV0BlT+UkZqgIiZiV37qzYVkKOhfZF0
+Oct 06 08:54:15 teaching-srv sshd[4445]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Oct 06 08:56:36 teaching-srv sshd[4169]: Connection from 10.42.8.89 port 50464 on 10.42.0.10 port 22 rdomain ""
+Oct 06 08:56:38 teaching-srv sshd[4169]: Accepted publickey for charlie from 10.42.8.89 port 50464 ssh2: ED25519 SHA256:kpNIciudWDf0lhjZ9iG04k0jdV9WHcI0hPacrC/MJri
+Oct 06 08:56:39 teaching-srv sshd[4169]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 08:57:49 teaching-srv sshd[4292]: Received disconnect from 10.42.8.89 port 54209:11: disconnected by user
+Oct 06 08:57:49 teaching-srv sshd[4292]: Disconnected from user backup 10.42.8.89 port 54209
+Oct 06 08:57:50 teaching-srv sshd[4292]: pam_unix(sshd:session): session closed for user backup
+Oct 06 08:59:41 teaching-srv sshd[4445]: Received disconnect from 198.51.100.42 port 55421:11: disconnected by user
+Oct 06 08:59:41 teaching-srv sshd[4445]: Disconnected from user alice 198.51.100.42 port 55421
+Oct 06 08:59:42 teaching-srv sshd[4445]: pam_unix(sshd:session): session closed for user alice
+Oct 06 09:00:56 teaching-srv sshd[4361]: Connection from 10.42.8.44 port 37772 on 10.42.0.10 port 22 rdomain ""
+Oct 06 09:00:58 teaching-srv sshd[4361]: Accepted publickey for backup from 10.42.8.44 port 37772 ssh2: ED25519 SHA256:85aWkB2Az/QveAbL6Ua6EaBL6fLj0tLS1Xx0zgIyNnc
+Oct 06 09:00:59 teaching-srv sshd[4361]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 09:03:52 teaching-srv sshd[4169]: Received disconnect from 10.42.8.89 port 50464:11: disconnected by user
+Oct 06 09:03:52 teaching-srv sshd[4169]: Disconnected from user charlie 10.42.8.89 port 50464
+Oct 06 09:03:53 teaching-srv sshd[4169]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 09:06:05 teaching-srv sshd[4361]: Received disconnect from 10.42.8.44 port 37772:11: disconnected by user
+Oct 06 09:06:05 teaching-srv sshd[4361]: Disconnected from user backup 10.42.8.44 port 37772
+Oct 06 09:06:06 teaching-srv sshd[4361]: pam_unix(sshd:session): session closed for user backup
+Oct 06 09:07:26 teaching-srv sshd[4328]: Connection from 10.42.8.77 port 45628 on 10.42.0.10 port 22 rdomain ""
+Oct 06 09:07:28 teaching-srv sshd[4328]: Accepted publickey for bob from 10.42.8.77 port 45628 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 09:07:29 teaching-srv sshd[4328]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 09:08:43 teaching-srv sshd[4328]: Received disconnect from 10.42.8.77 port 45628:11: disconnected by user
+Oct 06 09:08:43 teaching-srv sshd[4328]: Disconnected from user bob 10.42.8.77 port 45628
+Oct 06 09:08:44 teaching-srv sshd[4328]: pam_unix(sshd:session): session closed for user bob
+Oct 06 09:11:09 teaching-srv sshd[4196]: Connection from 10.42.8.26 port 43616 on 10.42.0.10 port 22 rdomain ""
+Oct 06 09:11:11 teaching-srv sshd[4196]: Accepted publickey for hassan from 10.42.8.26 port 43616 ssh2: ED25519 SHA256:IWbtUXsPVPtvkGR0ZQMo4dV/HvbROS3C1MW/QiwsgMf
+Oct 06 09:11:12 teaching-srv sshd[4196]: pam_unix(sshd:session): session opened for user hassan(uid=1008) by (uid=0)
+Oct 06 09:12:15 teaching-srv sshd[4226]: Connection from 10.42.8.63 port 39910 on 10.42.0.10 port 22 rdomain ""
+Oct 06 09:12:17 teaching-srv sshd[4226]: Accepted publickey for grace from 10.42.8.63 port 39910 ssh2: ED25519 SHA256:1Y5LMyvikIBhFKTxVetPOccXfOA5xZYoKjdJdQW+R8o
+Oct 06 09:12:18 teaching-srv sshd[4226]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 09:12:41 teaching-srv sshd[4496]: Connection from 10.42.8.58 port 58181 on 10.42.0.10 port 22 rdomain ""
+Oct 06 09:12:43 teaching-srv sshd[4496]: Accepted publickey for alice from 10.42.8.58 port 58181 ssh2: ED25519 SHA256:akr/EJMtH9zCWV0BlT+UkZqgIiZiV37qzYVkKOhfZF0
+Oct 06 09:12:44 teaching-srv sshd[4496]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Oct 06 09:15:12 teaching-srv sshd[4196]: Received disconnect from 10.42.8.26 port 43616:11: disconnected by user
+Oct 06 09:15:12 teaching-srv sshd[4196]: Disconnected from user hassan 10.42.8.26 port 43616
+Oct 06 09:15:13 teaching-srv sshd[4196]: pam_unix(sshd:session): session closed for user hassan
+Oct 06 09:19:12 teaching-srv sshd[4496]: Received disconnect from 10.42.8.58 port 58181:11: disconnected by user
+Oct 06 09:19:12 teaching-srv sshd[4496]: Disconnected from user alice 10.42.8.58 port 58181
+Oct 06 09:19:13 teaching-srv sshd[4496]: pam_unix(sshd:session): session closed for user alice
+Oct 06 09:22:47 teaching-srv sshd[4226]: Received disconnect from 10.42.8.63 port 39910:11: disconnected by user
+Oct 06 09:22:47 teaching-srv sshd[4226]: Disconnected from user grace 10.42.8.63 port 39910
+Oct 06 09:22:48 teaching-srv sshd[4226]: pam_unix(sshd:session): session closed for user grace
+Oct 06 09:37:20 teaching-srv sshd[4367]: Connection from 203.0.113.19 port 51112 on 10.42.0.10 port 22 rdomain ""
+Oct 06 09:37:22 teaching-srv sshd[4367]: Accepted publickey for bob from 203.0.113.19 port 51112 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 09:37:23 teaching-srv sshd[4367]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 09:41:20 teaching-srv sshd[4103]: Connection from 10.42.8.89 port 51633 on 10.42.0.10 port 22 rdomain ""
+Oct 06 09:41:22 teaching-srv sshd[4103]: Accepted publickey for alice from 10.42.8.89 port 51633 ssh2: ED25519 SHA256:akr/EJMtH9zCWV0BlT+UkZqgIiZiV37qzYVkKOhfZF0
+Oct 06 09:41:23 teaching-srv sshd[4103]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Oct 06 09:43:59 teaching-srv sshd[4433]: Connection from 10.42.8.26 port 57095 on 10.42.0.10 port 22 rdomain ""
+Oct 06 09:44:01 teaching-srv sshd[4433]: Accepted publickey for hassan from 10.42.8.26 port 57095 ssh2: ED25519 SHA256:IWbtUXsPVPtvkGR0ZQMo4dV/HvbROS3C1MW/QiwsgMf
+Oct 06 09:44:02 teaching-srv sshd[4433]: pam_unix(sshd:session): session opened for user hassan(uid=1008) by (uid=0)
+Oct 06 09:45:01 teaching-srv sshd[4367]: Received disconnect from 203.0.113.19 port 51112:11: disconnected by user
+Oct 06 09:45:01 teaching-srv sshd[4367]: Disconnected from user bob 203.0.113.19 port 51112
+Oct 06 09:45:02 teaching-srv sshd[4367]: pam_unix(sshd:session): session closed for user bob
+Oct 06 09:45:05 teaching-srv sshd[4433]: Received disconnect from 10.42.8.26 port 57095:11: disconnected by user
+Oct 06 09:45:05 teaching-srv sshd[4433]: Disconnected from user hassan 10.42.8.26 port 57095
+Oct 06 09:45:06 teaching-srv sshd[4433]: pam_unix(sshd:session): session closed for user hassan
+Oct 06 09:46:33 teaching-srv sshd[4370]: Connection from 10.42.8.31 port 57032 on 10.42.0.10 port 22 rdomain ""
+Oct 06 09:46:35 teaching-srv sshd[4370]: Accepted password for diana from 10.42.8.31 port 57032 ssh2
+Oct 06 09:46:36 teaching-srv sshd[4370]: pam_unix(sshd:session): session opened for user diana(uid=1004) by (uid=0)
+Oct 06 09:47:21 teaching-srv sshd[4421]: Connection from 192.0.2.24 port 43122 on 10.42.0.10 port 22 rdomain ""
+Oct 06 09:47:23 teaching-srv sshd[4421]: Accepted publickey for diana from 192.0.2.24 port 43122 ssh2: ED25519 SHA256:3S4wUG+hXYH2AYlDDHFmqbj547eijtB7XOEOocjamMr
+Oct 06 09:47:24 teaching-srv sshd[4421]: pam_unix(sshd:session): session opened for user diana(uid=1004) by (uid=0)
+Oct 06 09:49:55 teaching-srv sshd[4103]: Received disconnect from 10.42.8.89 port 51633:11: disconnected by user
+Oct 06 09:49:55 teaching-srv sshd[4103]: Disconnected from user alice 10.42.8.89 port 51633
+Oct 06 09:49:56 teaching-srv sshd[4103]: pam_unix(sshd:session): session closed for user alice
+Oct 06 09:50:29 teaching-srv sshd[4421]: Received disconnect from 192.0.2.24 port 43122:11: disconnected by user
+Oct 06 09:50:29 teaching-srv sshd[4421]: Disconnected from user diana 192.0.2.24 port 43122
+Oct 06 09:50:30 teaching-srv sshd[4421]: pam_unix(sshd:session): session closed for user diana
+Oct 06 09:56:53 teaching-srv sshd[4370]: Received disconnect from 10.42.8.31 port 57032:11: disconnected by user
+Oct 06 09:56:53 teaching-srv sshd[4370]: Disconnected from user diana 10.42.8.31 port 57032
+Oct 06 09:56:54 teaching-srv sshd[4370]: pam_unix(sshd:session): session closed for user diana
+Oct 06 09:57:11 teaching-srv sshd[4181]: Connection from 10.42.8.12 port 62649 on 10.42.0.10 port 22 rdomain ""
+Oct 06 09:57:13 teaching-srv sshd[4181]: Failed password for diana from 10.42.8.12 port 62649 ssh2
+Oct 06 09:57:19 teaching-srv sshd[4181]: Failed password for diana from 10.42.8.12 port 62649 ssh2
+Oct 06 09:57:28 teaching-srv sshd[4181]: Accepted password for diana from 10.42.8.12 port 62649 ssh2
+Oct 06 09:57:29 teaching-srv sshd[4181]: pam_unix(sshd:session): session opened for user diana(uid=1004) by (uid=0)
+Oct 06 09:59:07 teaching-srv sshd[4181]: Received disconnect from 10.42.8.12 port 62649:11: disconnected by user
+Oct 06 09:59:07 teaching-srv sshd[4181]: Disconnected from user diana 10.42.8.12 port 62649
+Oct 06 09:59:08 teaching-srv sshd[4181]: pam_unix(sshd:session): session closed for user diana
+Oct 06 10:03:03 teaching-srv sshd[4184]: Connection from 198.51.100.42 port 57513 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:03:05 teaching-srv sshd[4184]: Accepted password for fraser from 198.51.100.42 port 57513 ssh2
+Oct 06 10:03:06 teaching-srv sshd[4184]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 10:05:03 teaching-srv sshd[4253]: Connection from 10.42.8.58 port 64332 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:05:05 teaching-srv sshd[4253]: Failed password for lecturer from 10.42.8.58 port 64332 ssh2
+Oct 06 10:05:14 teaching-srv sshd[4253]: Failed password for lecturer from 10.42.8.58 port 64332 ssh2
+Oct 06 10:05:22 teaching-srv sshd[4253]: Accepted password for lecturer from 10.42.8.58 port 64332 ssh2
+Oct 06 10:05:23 teaching-srv sshd[4253]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 10:05:35 teaching-srv sshd[4331]: Connection from 10.42.8.58 port 60363 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:05:37 teaching-srv sshd[4331]: Accepted publickey for charlie from 10.42.8.58 port 60363 ssh2: ED25519 SHA256:kpNIciudWDf0lhjZ9iG04k0jdV9WHcI0hPacrC/MJri
+Oct 06 10:05:38 teaching-srv sshd[4331]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 10:09:09 teaching-srv sshd[4412]: Connection from 10.42.8.77 port 37153 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:09:11 teaching-srv sshd[4412]: Accepted publickey for backup from 10.42.8.77 port 37153 ssh2: ED25519 SHA256:85aWkB2Az/QveAbL6Ua6EaBL6fLj0tLS1Xx0zgIyNnc
+Oct 06 10:09:12 teaching-srv sshd[4412]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 10:10:58 teaching-srv sshd[4331]: Received disconnect from 10.42.8.58 port 60363:11: disconnected by user
+Oct 06 10:10:58 teaching-srv sshd[4331]: Disconnected from user charlie 10.42.8.58 port 60363
+Oct 06 10:10:59 teaching-srv sshd[4331]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 10:12:51 teaching-srv sshd[4184]: Received disconnect from 198.51.100.42 port 57513:11: disconnected by user
+Oct 06 10:12:51 teaching-srv sshd[4184]: Disconnected from user fraser 198.51.100.42 port 57513
+Oct 06 10:12:52 teaching-srv sshd[4184]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 10:13:31 teaching-srv sshd[4514]: Connection from 203.0.113.19 port 51672 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:13:33 teaching-srv sshd[4514]: Accepted publickey for lecturer from 203.0.113.19 port 51672 ssh2: ED25519 SHA256:Oq1P0g4ZpuO87W9D9NHGddGUqmguapJ9RruZL/EbQcv
+Oct 06 10:13:34 teaching-srv sshd[4514]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 10:15:47 teaching-srv sshd[4253]: Received disconnect from 10.42.8.58 port 64332:11: disconnected by user
+Oct 06 10:15:47 teaching-srv sshd[4253]: Disconnected from user lecturer 10.42.8.58 port 64332
+Oct 06 10:15:48 teaching-srv sshd[4253]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 10:16:11 teaching-srv sshd[4475]: Connection from 198.51.100.42 port 50501 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:16:13 teaching-srv sshd[4475]: Accepted password for bob from 198.51.100.42 port 50501 ssh2
+Oct 06 10:16:14 teaching-srv sshd[4475]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 10:16:34 teaching-srv sshd[4412]: Received disconnect from 10.42.8.77 port 37153:11: disconnected by user
+Oct 06 10:16:34 teaching-srv sshd[4412]: Disconnected from user backup 10.42.8.77 port 37153
+Oct 06 10:16:35 teaching-srv sshd[4412]: pam_unix(sshd:session): session closed for user backup
+Oct 06 10:20:38 teaching-srv sshd[4475]: Received disconnect from 198.51.100.42 port 50501:11: disconnected by user
+Oct 06 10:20:38 teaching-srv sshd[4475]: Disconnected from user bob 198.51.100.42 port 50501
+Oct 06 10:20:39 teaching-srv sshd[4475]: pam_unix(sshd:session): session closed for user bob
+Oct 06 10:23:08 teaching-srv sshd[4514]: Received disconnect from 203.0.113.19 port 51672:11: disconnected by user
+Oct 06 10:23:08 teaching-srv sshd[4514]: Disconnected from user lecturer 203.0.113.19 port 51672
+Oct 06 10:23:09 teaching-srv sshd[4514]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 10:26:41 teaching-srv sshd[4397]: Connection from 10.42.8.31 port 57674 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:26:43 teaching-srv sshd[4397]: Accepted password for grace from 10.42.8.31 port 57674 ssh2
+Oct 06 10:26:44 teaching-srv sshd[4397]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 10:27:54 teaching-srv sshd[4376]: Connection from 10.42.8.58 port 45017 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:27:56 teaching-srv sshd[4376]: Accepted publickey for bob from 10.42.8.58 port 45017 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 10:27:57 teaching-srv sshd[4376]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 10:29:05 teaching-srv sshd[4376]: Received disconnect from 10.42.8.58 port 45017:11: disconnected by user
+Oct 06 10:29:05 teaching-srv sshd[4376]: Disconnected from user bob 10.42.8.58 port 45017
+Oct 06 10:29:06 teaching-srv sshd[4376]: pam_unix(sshd:session): session closed for user bob
+Oct 06 10:29:57 teaching-srv sshd[4223]: Connection from 10.42.8.26 port 57883 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:29:57 teaching-srv sshd[4397]: Received disconnect from 10.42.8.31 port 57674:11: disconnected by user
+Oct 06 10:29:57 teaching-srv sshd[4397]: Disconnected from user grace 10.42.8.31 port 57674
+Oct 06 10:29:58 teaching-srv sshd[4397]: pam_unix(sshd:session): session closed for user grace
+Oct 06 10:29:59 teaching-srv sshd[4223]: Accepted publickey for diana from 10.42.8.26 port 57883 ssh2: ED25519 SHA256:3S4wUG+hXYH2AYlDDHFmqbj547eijtB7XOEOocjamMr
+Oct 06 10:30:00 teaching-srv sshd[4223]: pam_unix(sshd:session): session opened for user diana(uid=1004) by (uid=0)
+Oct 06 10:33:04 teaching-srv sshd[4178]: Connection from 198.51.100.42 port 45722 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:33:06 teaching-srv sshd[4178]: Accepted publickey for bob from 198.51.100.42 port 45722 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 10:33:07 teaching-srv sshd[4178]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 10:36:38 teaching-srv sshd[4223]: Received disconnect from 10.42.8.26 port 57883:11: disconnected by user
+Oct 06 10:36:38 teaching-srv sshd[4223]: Disconnected from user diana 10.42.8.26 port 57883
+Oct 06 10:36:39 teaching-srv sshd[4223]: pam_unix(sshd:session): session closed for user diana
+Oct 06 10:37:26 teaching-srv sshd[4136]: Connection from 198.51.100.42 port 44007 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:37:28 teaching-srv sshd[4136]: Accepted publickey for backup from 198.51.100.42 port 44007 ssh2: ED25519 SHA256:85aWkB2Az/QveAbL6Ua6EaBL6fLj0tLS1Xx0zgIyNnc
+Oct 06 10:37:29 teaching-srv sshd[4136]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 10:39:58 teaching-srv sshd[4178]: Received disconnect from 198.51.100.42 port 45722:11: disconnected by user
+Oct 06 10:39:58 teaching-srv sshd[4178]: Disconnected from user bob 198.51.100.42 port 45722
+Oct 06 10:39:59 teaching-srv sshd[4178]: pam_unix(sshd:session): session closed for user bob
+Oct 06 10:41:42 teaching-srv sshd[4235]: Connection from 10.42.8.89 port 54990 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:41:44 teaching-srv sshd[4235]: Accepted publickey for grace from 10.42.8.89 port 54990 ssh2: ED25519 SHA256:1Y5LMyvikIBhFKTxVetPOccXfOA5xZYoKjdJdQW+R8o
+Oct 06 10:41:45 teaching-srv sshd[4235]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 10:42:19 teaching-srv sshd[4235]: Received disconnect from 10.42.8.89 port 54990:11: disconnected by user
+Oct 06 10:42:19 teaching-srv sshd[4235]: Disconnected from user grace 10.42.8.89 port 54990
+Oct 06 10:42:20 teaching-srv sshd[4235]: pam_unix(sshd:session): session closed for user grace
+Oct 06 10:42:46 teaching-srv sshd[4145]: Connection from 10.42.8.31 port 40383 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:42:48 teaching-srv sshd[4145]: Accepted publickey for fraser from 10.42.8.31 port 40383 ssh2: ED25519 SHA256:uC9jvOgY+j0QsDrtvtM156tX5FqdHMiKPxc9HyIIBEq
+Oct 06 10:42:49 teaching-srv sshd[4145]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 10:43:38 teaching-srv sshd[4136]: Received disconnect from 198.51.100.42 port 44007:11: disconnected by user
+Oct 06 10:43:38 teaching-srv sshd[4136]: Disconnected from user backup 198.51.100.42 port 44007
+Oct 06 10:43:39 teaching-srv sshd[4136]: pam_unix(sshd:session): session closed for user backup
+Oct 06 10:43:45 teaching-srv sshd[4400]: Connection from 192.0.2.24 port 54613 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:43:47 teaching-srv sshd[4400]: Accepted publickey for hassan from 192.0.2.24 port 54613 ssh2: ED25519 SHA256:IWbtUXsPVPtvkGR0ZQMo4dV/HvbROS3C1MW/QiwsgMf
+Oct 06 10:43:48 teaching-srv sshd[4400]: pam_unix(sshd:session): session opened for user hassan(uid=1008) by (uid=0)
+Oct 06 10:44:37 teaching-srv sshd[4145]: Received disconnect from 10.42.8.31 port 40383:11: disconnected by user
+Oct 06 10:44:37 teaching-srv sshd[4145]: Disconnected from user fraser 10.42.8.31 port 40383
+Oct 06 10:44:38 teaching-srv sshd[4145]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 10:47:15 teaching-srv sshd[4256]: Connection from 10.42.8.21 port 42430 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:47:17 teaching-srv sshd[4256]: Accepted password for grace from 10.42.8.21 port 42430 ssh2
+Oct 06 10:47:18 teaching-srv sshd[4256]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 10:48:22 teaching-srv sshd[4400]: Received disconnect from 192.0.2.24 port 54613:11: disconnected by user
+Oct 06 10:48:22 teaching-srv sshd[4400]: Disconnected from user hassan 192.0.2.24 port 54613
+Oct 06 10:48:23 teaching-srv sshd[4400]: pam_unix(sshd:session): session closed for user hassan
+Oct 06 10:48:42 teaching-srv sshd[4499]: Connection from 10.42.8.44 port 59387 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:48:44 teaching-srv sshd[4499]: Accepted publickey for alice from 10.42.8.44 port 59387 ssh2: ED25519 SHA256:akr/EJMtH9zCWV0BlT+UkZqgIiZiV37qzYVkKOhfZF0
+Oct 06 10:48:45 teaching-srv sshd[4499]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Oct 06 10:52:55 teaching-srv sshd[4499]: Received disconnect from 10.42.8.44 port 59387:11: disconnected by user
+Oct 06 10:52:55 teaching-srv sshd[4499]: Disconnected from user alice 10.42.8.44 port 59387
+Oct 06 10:52:56 teaching-srv sshd[4499]: pam_unix(sshd:session): session closed for user alice
+Oct 06 10:57:10 teaching-srv sshd[4256]: Received disconnect from 10.42.8.21 port 42430:11: disconnected by user
+Oct 06 10:57:10 teaching-srv sshd[4256]: Disconnected from user grace 10.42.8.21 port 42430
+Oct 06 10:57:11 teaching-srv sshd[4256]: pam_unix(sshd:session): session closed for user grace
+Oct 06 10:57:27 teaching-srv sshd[4511]: Connection from 10.42.8.89 port 46110 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:57:29 teaching-srv sshd[4511]: Accepted password for alice from 10.42.8.89 port 46110 ssh2
+Oct 06 10:57:30 teaching-srv sshd[4511]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Oct 06 10:58:04 teaching-srv sshd[4187]: Connection from 192.0.2.24 port 42432 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:58:06 teaching-srv sshd[4187]: Accepted password for hassan from 192.0.2.24 port 42432 ssh2
+Oct 06 10:58:07 teaching-srv sshd[4187]: pam_unix(sshd:session): session opened for user hassan(uid=1008) by (uid=0)
+Oct 06 10:58:07 teaching-srv sshd[4511]: Received disconnect from 10.42.8.89 port 46110:11: disconnected by user
+Oct 06 10:58:07 teaching-srv sshd[4511]: Disconnected from user alice 10.42.8.89 port 46110
+Oct 06 10:58:08 teaching-srv sshd[4511]: pam_unix(sshd:session): session closed for user alice
+Oct 06 10:59:04 teaching-srv sshd[4286]: Connection from 10.42.8.17 port 47262 on 10.42.0.10 port 22 rdomain ""
+Oct 06 10:59:06 teaching-srv sshd[4286]: Accepted publickey for eva from 10.42.8.17 port 47262 ssh2: ED25519 SHA256:D2hYwjjgagq99PgKmkDJhOuuKor2J8iR2VQq73StO6t
+Oct 06 10:59:07 teaching-srv sshd[4286]: pam_unix(sshd:session): session opened for user eva(uid=1005) by (uid=0)
+Oct 06 11:01:43 teaching-srv sshd[4286]: Received disconnect from 10.42.8.17 port 47262:11: disconnected by user
+Oct 06 11:01:43 teaching-srv sshd[4286]: Disconnected from user eva 10.42.8.17 port 47262
+Oct 06 11:01:44 teaching-srv sshd[4286]: pam_unix(sshd:session): session closed for user eva
+Oct 06 11:03:51 teaching-srv sshd[4325]: Connection from 10.42.8.63 port 62785 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:03:53 teaching-srv sshd[4325]: Accepted publickey for backup from 10.42.8.63 port 62785 ssh2: ED25519 SHA256:85aWkB2Az/QveAbL6Ua6EaBL6fLj0tLS1Xx0zgIyNnc
+Oct 06 11:03:54 teaching-srv sshd[4325]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 11:07:00 teaching-srv sshd[4343]: Connection from 10.42.8.77 port 53423 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:07:02 teaching-srv sshd[4343]: Accepted publickey for charlie from 10.42.8.77 port 53423 ssh2: ED25519 SHA256:kpNIciudWDf0lhjZ9iG04k0jdV9WHcI0hPacrC/MJri
+Oct 06 11:07:03 teaching-srv sshd[4343]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 11:07:09 teaching-srv sshd[4187]: Received disconnect from 192.0.2.24 port 42432:11: disconnected by user
+Oct 06 11:07:09 teaching-srv sshd[4187]: Disconnected from user hassan 192.0.2.24 port 42432
+Oct 06 11:07:10 teaching-srv sshd[4187]: pam_unix(sshd:session): session closed for user hassan
+Oct 06 11:07:16 teaching-srv sshd[4325]: Received disconnect from 10.42.8.63 port 62785:11: disconnected by user
+Oct 06 11:07:16 teaching-srv sshd[4325]: Disconnected from user backup 10.42.8.63 port 62785
+Oct 06 11:07:17 teaching-srv sshd[4325]: pam_unix(sshd:session): session closed for user backup
+Oct 06 11:07:32 teaching-srv sshd[4202]: Connection from 192.0.2.24 port 37912 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:07:34 teaching-srv sshd[4202]: Accepted publickey for backup from 192.0.2.24 port 37912 ssh2: ED25519 SHA256:85aWkB2Az/QveAbL6Ua6EaBL6fLj0tLS1Xx0zgIyNnc
+Oct 06 11:07:35 teaching-srv sshd[4202]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 11:09:49 teaching-srv sshd[4343]: Received disconnect from 10.42.8.77 port 53423:11: disconnected by user
+Oct 06 11:09:49 teaching-srv sshd[4343]: Disconnected from user charlie 10.42.8.77 port 53423
+Oct 06 11:09:50 teaching-srv sshd[4343]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 11:11:15 teaching-srv sshd[4346]: Connection from 10.42.8.17 port 44332 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:11:17 teaching-srv sshd[4346]: Accepted publickey for eva from 10.42.8.17 port 44332 ssh2: ED25519 SHA256:D2hYwjjgagq99PgKmkDJhOuuKor2J8iR2VQq73StO6t
+Oct 06 11:11:18 teaching-srv sshd[4346]: pam_unix(sshd:session): session opened for user eva(uid=1005) by (uid=0)
+Oct 06 11:11:37 teaching-srv sshd[4304]: Connection from 10.42.8.31 port 45116 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:11:39 teaching-srv sshd[4304]: Accepted publickey for diana from 10.42.8.31 port 45116 ssh2: ED25519 SHA256:3S4wUG+hXYH2AYlDDHFmqbj547eijtB7XOEOocjamMr
+Oct 06 11:11:40 teaching-srv sshd[4304]: pam_unix(sshd:session): session opened for user diana(uid=1004) by (uid=0)
+Oct 06 11:13:13 teaching-srv sshd[4403]: Connection from 10.42.8.17 port 54227 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:13:15 teaching-srv sshd[4403]: Accepted publickey for lecturer from 10.42.8.17 port 54227 ssh2: ED25519 SHA256:Oq1P0g4ZpuO87W9D9NHGddGUqmguapJ9RruZL/EbQcv
+Oct 06 11:13:16 teaching-srv sshd[4403]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 11:13:22 teaching-srv sshd[4304]: Received disconnect from 10.42.8.31 port 45116:11: disconnected by user
+Oct 06 11:13:22 teaching-srv sshd[4304]: Disconnected from user diana 10.42.8.31 port 45116
+Oct 06 11:13:23 teaching-srv sshd[4304]: pam_unix(sshd:session): session closed for user diana
+Oct 06 11:14:35 teaching-srv sshd[4202]: Received disconnect from 192.0.2.24 port 37912:11: disconnected by user
+Oct 06 11:14:35 teaching-srv sshd[4202]: Disconnected from user backup 192.0.2.24 port 37912
+Oct 06 11:14:36 teaching-srv sshd[4202]: pam_unix(sshd:session): session closed for user backup
+Oct 06 11:14:53 teaching-srv sshd[4346]: Received disconnect from 10.42.8.17 port 44332:11: disconnected by user
+Oct 06 11:14:53 teaching-srv sshd[4346]: Disconnected from user eva 10.42.8.17 port 44332
+Oct 06 11:14:54 teaching-srv sshd[4346]: pam_unix(sshd:session): session closed for user eva
+Oct 06 11:15:29 teaching-srv sshd[4448]: Connection from 10.42.8.58 port 50828 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:15:31 teaching-srv sshd[4448]: Accepted publickey for backup from 10.42.8.58 port 50828 ssh2: ED25519 SHA256:85aWkB2Az/QveAbL6Ua6EaBL6fLj0tLS1Xx0zgIyNnc
+Oct 06 11:15:32 teaching-srv sshd[4448]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 11:17:01 teaching-srv sshd[4157]: Connection from 10.42.8.63 port 63862 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:17:03 teaching-srv sshd[4157]: Accepted publickey for eva from 10.42.8.63 port 63862 ssh2: ED25519 SHA256:D2hYwjjgagq99PgKmkDJhOuuKor2J8iR2VQq73StO6t
+Oct 06 11:17:04 teaching-srv sshd[4157]: pam_unix(sshd:session): session opened for user eva(uid=1005) by (uid=0)
+Oct 06 11:17:12 teaching-srv sshd[6200]: Failed password for admin from 185.43.12.8 port 49120 ssh2
+Oct 06 11:17:16 teaching-srv sshd[6200]: Failed password for admin from 185.43.12.8 port 49120 ssh2
+Oct 06 11:17:17 teaching-srv sshd[4448]: Received disconnect from 10.42.8.58 port 50828:11: disconnected by user
+Oct 06 11:17:17 teaching-srv sshd[4448]: Disconnected from user backup 10.42.8.58 port 50828
+Oct 06 11:17:18 teaching-srv sshd[4448]: pam_unix(sshd:session): session closed for user backup
+Oct 06 11:17:20 teaching-srv sshd[6200]: Failed password for admin from 185.43.12.8 port 49120 ssh2
+Oct 06 11:17:24 teaching-srv sshd[6200]: Failed password for admin from 185.43.12.8 port 49120 ssh2
+Oct 06 11:17:28 teaching-srv sshd[6200]: Failed password for admin from 185.43.12.8 port 49120 ssh2
+Oct 06 11:17:30 teaching-srv sshd[6200]: Connection closed by authenticating user admin 185.43.12.8 port 49120 [preauth]
+Oct 06 11:17:38 teaching-srv sshd[6201]: Failed password for admin from 185.43.12.8 port 49127 ssh2
+Oct 06 11:17:42 teaching-srv sshd[6201]: Failed password for admin from 185.43.12.8 port 49127 ssh2
+Oct 06 11:17:46 teaching-srv sshd[6201]: Failed password for admin from 185.43.12.8 port 49127 ssh2
+Oct 06 11:17:50 teaching-srv sshd[6201]: Failed password for admin from 185.43.12.8 port 49127 ssh2
+Oct 06 11:17:54 teaching-srv sshd[6201]: Failed password for admin from 185.43.12.8 port 49127 ssh2
+Oct 06 11:17:56 teaching-srv sshd[6201]: Connection closed by authenticating user admin 185.43.12.8 port 49127 [preauth]
+Oct 06 11:18:04 teaching-srv sshd[6202]: Failed password for admin from 185.43.12.8 port 49134 ssh2
+Oct 06 11:18:08 teaching-srv sshd[6202]: Failed password for admin from 185.43.12.8 port 49134 ssh2
+Oct 06 11:18:12 teaching-srv sshd[6202]: Failed password for admin from 185.43.12.8 port 49134 ssh2
+Oct 06 11:18:16 teaching-srv sshd[6202]: Failed password for admin from 185.43.12.8 port 49134 ssh2
+Oct 06 11:18:20 teaching-srv sshd[6202]: Failed password for admin from 185.43.12.8 port 49134 ssh2
+Oct 06 11:18:22 teaching-srv sshd[6202]: Connection closed by authenticating user admin 185.43.12.8 port 49134 [preauth]
+Oct 06 11:18:30 teaching-srv sshd[6203]: Failed password for admin from 185.43.12.8 port 49141 ssh2
+Oct 06 11:18:34 teaching-srv sshd[6203]: Failed password for admin from 185.43.12.8 port 49141 ssh2
+Oct 06 11:18:38 teaching-srv sshd[6203]: Failed password for admin from 185.43.12.8 port 49141 ssh2
+Oct 06 11:18:42 teaching-srv sshd[6203]: Failed password for admin from 185.43.12.8 port 49141 ssh2
+Oct 06 11:18:46 teaching-srv sshd[6203]: Failed password for admin from 185.43.12.8 port 49141 ssh2
+Oct 06 11:18:48 teaching-srv sshd[6203]: Connection closed by authenticating user admin 185.43.12.8 port 49141 [preauth]
+Oct 06 11:18:56 teaching-srv sshd[6204]: Failed password for admin from 185.43.12.8 port 49148 ssh2
+Oct 06 11:19:00 teaching-srv sshd[6204]: Failed password for admin from 185.43.12.8 port 49148 ssh2
+Oct 06 11:19:04 teaching-srv sshd[6204]: Failed password for admin from 185.43.12.8 port 49148 ssh2
+Oct 06 11:19:08 teaching-srv sshd[6204]: Failed password for admin from 185.43.12.8 port 49148 ssh2
+Oct 06 11:19:12 teaching-srv sshd[6204]: Failed password for admin from 185.43.12.8 port 49148 ssh2
+Oct 06 11:19:14 teaching-srv sshd[6204]: Connection closed by authenticating user admin 185.43.12.8 port 49148 [preauth]
+Oct 06 11:19:22 teaching-srv sshd[6205]: Failed password for admin from 185.43.12.8 port 49155 ssh2
+Oct 06 11:19:26 teaching-srv sshd[6205]: Failed password for admin from 185.43.12.8 port 49155 ssh2
+Oct 06 11:19:30 teaching-srv sshd[6205]: Failed password for admin from 185.43.12.8 port 49155 ssh2
+Oct 06 11:19:31 teaching-srv sshd[4403]: Received disconnect from 10.42.8.17 port 54227:11: disconnected by user
+Oct 06 11:19:31 teaching-srv sshd[4403]: Disconnected from user lecturer 10.42.8.17 port 54227
+Oct 06 11:19:32 teaching-srv sshd[4403]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 11:19:34 teaching-srv sshd[6205]: Failed password for admin from 185.43.12.8 port 49155 ssh2
+Oct 06 11:19:38 teaching-srv sshd[6205]: Failed password for admin from 185.43.12.8 port 49155 ssh2
+Oct 06 11:19:40 teaching-srv sshd[6205]: Connection closed by authenticating user admin 185.43.12.8 port 49155 [preauth]
+Oct 06 11:19:52 teaching-srv sshd[6210]: Connection from 185.43.12.8 port 49168 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:19:55 teaching-srv sshd[6210]: Accepted password for admin from 185.43.12.8 port 49168 ssh2
+Oct 06 11:19:56 teaching-srv sshd[6210]: pam_unix(sshd:session): session opened for user admin(uid=1011) by (uid=0)
+Oct 06 11:23:09 teaching-srv sshd[6210]: Received disconnect from 185.43.12.8 port 49168:11: disconnected by user
+Oct 06 11:23:09 teaching-srv sshd[6210]: Disconnected from user admin 185.43.12.8 port 49168
+Oct 06 11:23:10 teaching-srv sshd[6210]: pam_unix(sshd:session): session closed for user admin
+Oct 06 11:23:58 teaching-srv sshd[4166]: Connection from 10.42.8.12 port 58394 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:24:00 teaching-srv sshd[4166]: Accepted publickey for lecturer from 10.42.8.12 port 58394 ssh2: ED25519 SHA256:Oq1P0g4ZpuO87W9D9NHGddGUqmguapJ9RruZL/EbQcv
+Oct 06 11:24:01 teaching-srv sshd[4166]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 11:25:34 teaching-srv sshd[4490]: Connection from 203.0.113.19 port 54527 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:25:36 teaching-srv sshd[4490]: Accepted publickey for bob from 203.0.113.19 port 54527 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 11:25:37 teaching-srv sshd[4490]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 11:25:49 teaching-srv sshd[4157]: Received disconnect from 10.42.8.63 port 63862:11: disconnected by user
+Oct 06 11:25:49 teaching-srv sshd[4157]: Disconnected from user eva 10.42.8.63 port 63862
+Oct 06 11:25:50 teaching-srv sshd[4157]: pam_unix(sshd:session): session closed for user eva
+Oct 06 11:26:11 teaching-srv sshd[4283]: Connection from 10.42.8.12 port 40384 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:26:13 teaching-srv sshd[4283]: Accepted publickey for lecturer from 10.42.8.12 port 40384 ssh2: ED25519 SHA256:Oq1P0g4ZpuO87W9D9NHGddGUqmguapJ9RruZL/EbQcv
+Oct 06 11:26:14 teaching-srv sshd[4283]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 11:27:05 teaching-srv sshd[4166]: Received disconnect from 10.42.8.12 port 58394:11: disconnected by user
+Oct 06 11:27:05 teaching-srv sshd[4166]: Disconnected from user lecturer 10.42.8.12 port 58394
+Oct 06 11:27:06 teaching-srv sshd[4166]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 11:30:24 teaching-srv sshd[4112]: Connection from 10.42.8.58 port 61900 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:30:26 teaching-srv sshd[4112]: Accepted publickey for bob from 10.42.8.58 port 61900 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 11:30:27 teaching-srv sshd[4112]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 11:31:39 teaching-srv sshd[4112]: Received disconnect from 10.42.8.58 port 61900:11: disconnected by user
+Oct 06 11:31:39 teaching-srv sshd[4112]: Disconnected from user bob 10.42.8.58 port 61900
+Oct 06 11:31:40 teaching-srv sshd[4112]: pam_unix(sshd:session): session closed for user bob
+Oct 06 11:31:42 teaching-srv sshd[4340]: Connection from 10.42.8.63 port 41836 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:31:44 teaching-srv sshd[4340]: Accepted publickey for bob from 10.42.8.63 port 41836 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 11:31:45 teaching-srv sshd[4340]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 11:32:09 teaching-srv sshd[4175]: Connection from 10.42.8.44 port 37075 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:32:11 teaching-srv sshd[4175]: Accepted publickey for backup from 10.42.8.44 port 37075 ssh2: ED25519 SHA256:85aWkB2Az/QveAbL6Ua6EaBL6fLj0tLS1Xx0zgIyNnc
+Oct 06 11:32:12 teaching-srv sshd[4175]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 11:33:32 teaching-srv sshd[4508]: Connection from 10.42.8.63 port 57084 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:33:34 teaching-srv sshd[4508]: Accepted publickey for grace from 10.42.8.63 port 57084 ssh2: ED25519 SHA256:1Y5LMyvikIBhFKTxVetPOccXfOA5xZYoKjdJdQW+R8o
+Oct 06 11:33:35 teaching-srv sshd[4508]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 11:34:07 teaching-srv sshd[4490]: Received disconnect from 203.0.113.19 port 54527:11: disconnected by user
+Oct 06 11:34:07 teaching-srv sshd[4490]: Disconnected from user bob 203.0.113.19 port 54527
+Oct 06 11:34:08 teaching-srv sshd[4490]: pam_unix(sshd:session): session closed for user bob
+Oct 06 11:35:27 teaching-srv sshd[4442]: Connection from 10.42.8.89 port 35060 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:35:29 teaching-srv sshd[4442]: Accepted publickey for fraser from 10.42.8.89 port 35060 ssh2: ED25519 SHA256:uC9jvOgY+j0QsDrtvtM156tX5FqdHMiKPxc9HyIIBEq
+Oct 06 11:35:30 teaching-srv sshd[4442]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 11:36:48 teaching-srv sshd[4283]: Received disconnect from 10.42.8.12 port 40384:11: disconnected by user
+Oct 06 11:36:48 teaching-srv sshd[4283]: Disconnected from user lecturer 10.42.8.12 port 40384
+Oct 06 11:36:49 teaching-srv sshd[4283]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 11:36:58 teaching-srv sshd[4172]: Connection from 10.42.8.31 port 37604 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:37:00 teaching-srv sshd[4172]: Accepted publickey for backup from 10.42.8.31 port 37604 ssh2: ED25519 SHA256:85aWkB2Az/QveAbL6Ua6EaBL6fLj0tLS1Xx0zgIyNnc
+Oct 06 11:37:01 teaching-srv sshd[4172]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 11:37:24 teaching-srv sshd[4175]: Received disconnect from 10.42.8.44 port 37075:11: disconnected by user
+Oct 06 11:37:24 teaching-srv sshd[4175]: Disconnected from user backup 10.42.8.44 port 37075
+Oct 06 11:37:25 teaching-srv sshd[4175]: pam_unix(sshd:session): session closed for user backup
+Oct 06 11:38:40 teaching-srv sshd[4442]: Received disconnect from 10.42.8.89 port 35060:11: disconnected by user
+Oct 06 11:38:40 teaching-srv sshd[4442]: Disconnected from user fraser 10.42.8.89 port 35060
+Oct 06 11:38:41 teaching-srv sshd[4442]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 11:38:46 teaching-srv sshd[4508]: Received disconnect from 10.42.8.63 port 57084:11: disconnected by user
+Oct 06 11:38:46 teaching-srv sshd[4508]: Disconnected from user grace 10.42.8.63 port 57084
+Oct 06 11:38:47 teaching-srv sshd[4508]: pam_unix(sshd:session): session closed for user grace
+Oct 06 11:39:29 teaching-srv sshd[4340]: Received disconnect from 10.42.8.63 port 41836:11: disconnected by user
+Oct 06 11:39:29 teaching-srv sshd[4340]: Disconnected from user bob 10.42.8.63 port 41836
+Oct 06 11:39:30 teaching-srv sshd[4340]: pam_unix(sshd:session): session closed for user bob
+Oct 06 11:39:58 teaching-srv sshd[4172]: Received disconnect from 10.42.8.31 port 37604:11: disconnected by user
+Oct 06 11:39:58 teaching-srv sshd[4172]: Disconnected from user backup 10.42.8.31 port 37604
+Oct 06 11:39:59 teaching-srv sshd[4172]: pam_unix(sshd:session): session closed for user backup
+Oct 06 11:42:04 teaching-srv sshd[4142]: Connection from 10.42.8.44 port 44873 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:42:06 teaching-srv sshd[4142]: Accepted publickey for fraser from 10.42.8.44 port 44873 ssh2: ED25519 SHA256:uC9jvOgY+j0QsDrtvtM156tX5FqdHMiKPxc9HyIIBEq
+Oct 06 11:42:07 teaching-srv sshd[4142]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 11:42:38 teaching-srv sshd[4319]: Connection from 10.42.8.58 port 51469 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:42:40 teaching-srv sshd[4319]: Accepted password for charlie from 10.42.8.58 port 51469 ssh2
+Oct 06 11:42:41 teaching-srv sshd[4319]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 11:46:17 teaching-srv sshd[4319]: Received disconnect from 10.42.8.58 port 51469:11: disconnected by user
+Oct 06 11:46:17 teaching-srv sshd[4319]: Disconnected from user charlie 10.42.8.58 port 51469
+Oct 06 11:46:18 teaching-srv sshd[4319]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 11:47:08 teaching-srv sshd[4142]: Received disconnect from 10.42.8.44 port 44873:11: disconnected by user
+Oct 06 11:47:08 teaching-srv sshd[4142]: Disconnected from user fraser 10.42.8.44 port 44873
+Oct 06 11:47:09 teaching-srv sshd[4142]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 11:51:43 teaching-srv sshd[4322]: Connection from 192.0.2.81 port 50333 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:51:45 teaching-srv sshd[4322]: Accepted password for fraser from 192.0.2.81 port 50333 ssh2
+Oct 06 11:51:46 teaching-srv sshd[4322]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 11:54:46 teaching-srv sshd[4217]: Connection from 10.42.8.17 port 54744 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:54:48 teaching-srv sshd[4217]: Accepted publickey for charlie from 10.42.8.17 port 54744 ssh2: ED25519 SHA256:kpNIciudWDf0lhjZ9iG04k0jdV9WHcI0hPacrC/MJri
+Oct 06 11:54:49 teaching-srv sshd[4217]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 11:57:38 teaching-srv sshd[4322]: Received disconnect from 192.0.2.81 port 50333:11: disconnected by user
+Oct 06 11:57:38 teaching-srv sshd[4322]: Disconnected from user fraser 192.0.2.81 port 50333
+Oct 06 11:57:39 teaching-srv sshd[4322]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 11:58:26 teaching-srv sshd[4415]: Connection from 192.0.2.81 port 53948 on 10.42.0.10 port 22 rdomain ""
+Oct 06 11:58:28 teaching-srv sshd[4415]: Accepted password for charlie from 192.0.2.81 port 53948 ssh2
+Oct 06 11:58:29 teaching-srv sshd[4415]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 11:59:06 teaching-srv sshd[4415]: Received disconnect from 192.0.2.81 port 53948:11: disconnected by user
+Oct 06 11:59:06 teaching-srv sshd[4415]: Disconnected from user charlie 192.0.2.81 port 53948
+Oct 06 11:59:07 teaching-srv sshd[4415]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 12:01:00 teaching-srv sshd[4124]: Connection from 10.42.8.58 port 42757 on 10.42.0.10 port 22 rdomain ""
+Oct 06 12:01:02 teaching-srv sshd[4124]: Accepted publickey for alice from 10.42.8.58 port 42757 ssh2: ED25519 SHA256:akr/EJMtH9zCWV0BlT+UkZqgIiZiV37qzYVkKOhfZF0
+Oct 06 12:01:03 teaching-srv sshd[4124]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Oct 06 12:05:19 teaching-srv sshd[4217]: Received disconnect from 10.42.8.17 port 54744:11: disconnected by user
+Oct 06 12:05:19 teaching-srv sshd[4217]: Disconnected from user charlie 10.42.8.17 port 54744
+Oct 06 12:05:20 teaching-srv sshd[4217]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 12:06:25 teaching-srv sshd[4124]: Received disconnect from 10.42.8.58 port 42757:11: disconnected by user
+Oct 06 12:06:25 teaching-srv sshd[4124]: Disconnected from user alice 10.42.8.58 port 42757
+Oct 06 12:06:26 teaching-srv sshd[4124]: pam_unix(sshd:session): session closed for user alice
+Oct 06 12:15:02 teaching-srv sshd[4190]: Connection from 192.0.2.81 port 37217 on 10.42.0.10 port 22 rdomain ""
+Oct 06 12:15:04 teaching-srv sshd[4190]: Accepted publickey for charlie from 192.0.2.81 port 37217 ssh2: ED25519 SHA256:kpNIciudWDf0lhjZ9iG04k0jdV9WHcI0hPacrC/MJri
+Oct 06 12:15:05 teaching-srv sshd[4190]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 12:16:58 teaching-srv sshd[4349]: Connection from 203.0.113.19 port 37045 on 10.42.0.10 port 22 rdomain ""
+Oct 06 12:17:00 teaching-srv sshd[4349]: Accepted password for alice from 203.0.113.19 port 37045 ssh2
+Oct 06 12:17:01 teaching-srv sshd[4349]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Oct 06 12:17:22 teaching-srv sshd[4190]: Received disconnect from 192.0.2.81 port 37217:11: disconnected by user
+Oct 06 12:17:22 teaching-srv sshd[4190]: Disconnected from user charlie 192.0.2.81 port 37217
+Oct 06 12:17:23 teaching-srv sshd[4190]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 12:19:19 teaching-srv sshd[4274]: Connection from 10.42.8.89 port 50898 on 10.42.0.10 port 22 rdomain ""
+Oct 06 12:19:21 teaching-srv sshd[4274]: Accepted publickey for fraser from 10.42.8.89 port 50898 ssh2: ED25519 SHA256:uC9jvOgY+j0QsDrtvtM156tX5FqdHMiKPxc9HyIIBEq
+Oct 06 12:19:22 teaching-srv sshd[4274]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 12:23:40 teaching-srv sshd[4349]: Received disconnect from 203.0.113.19 port 37045:11: disconnected by user
+Oct 06 12:23:40 teaching-srv sshd[4349]: Disconnected from user alice 203.0.113.19 port 37045
+Oct 06 12:23:41 teaching-srv sshd[4349]: pam_unix(sshd:session): session closed for user alice
+Oct 06 12:25:32 teaching-srv sshd[4337]: Connection from 10.42.8.21 port 46740 on 10.42.0.10 port 22 rdomain ""
+Oct 06 12:25:34 teaching-srv sshd[4337]: Failed password for eva from 10.42.8.21 port 46740 ssh2
+Oct 06 12:25:42 teaching-srv sshd[4337]: Failed password for eva from 10.42.8.21 port 46740 ssh2
+Oct 06 12:25:49 teaching-srv sshd[4337]: Accepted password for eva from 10.42.8.21 port 46740 ssh2
+Oct 06 12:25:50 teaching-srv sshd[4337]: pam_unix(sshd:session): session opened for user eva(uid=1005) by (uid=0)
+Oct 06 12:25:56 teaching-srv sshd[4274]: Received disconnect from 10.42.8.89 port 50898:11: disconnected by user
+Oct 06 12:25:56 teaching-srv sshd[4274]: Disconnected from user fraser 10.42.8.89 port 50898
+Oct 06 12:25:57 teaching-srv sshd[4274]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 12:33:21 teaching-srv sshd[4337]: Received disconnect from 10.42.8.21 port 46740:11: disconnected by user
+Oct 06 12:33:21 teaching-srv sshd[4337]: Disconnected from user eva 10.42.8.21 port 46740
+Oct 06 12:33:22 teaching-srv sshd[4337]: pam_unix(sshd:session): session closed for user eva
+Oct 06 12:33:52 teaching-srv sshd[4265]: Connection from 10.42.8.44 port 57991 on 10.42.0.10 port 22 rdomain ""
+Oct 06 12:33:54 teaching-srv sshd[4265]: Accepted password for diana from 10.42.8.44 port 57991 ssh2
+Oct 06 12:33:55 teaching-srv sshd[4265]: pam_unix(sshd:session): session opened for user diana(uid=1004) by (uid=0)
+Oct 06 12:34:34 teaching-srv sshd[4451]: Connection from 10.42.8.26 port 41176 on 10.42.0.10 port 22 rdomain ""
+Oct 06 12:34:36 teaching-srv sshd[4436]: Connection from 10.42.8.89 port 53639 on 10.42.0.10 port 22 rdomain ""
+Oct 06 12:34:36 teaching-srv sshd[4451]: Accepted publickey for backup from 10.42.8.26 port 41176 ssh2: ED25519 SHA256:85aWkB2Az/QveAbL6Ua6EaBL6fLj0tLS1Xx0zgIyNnc
+Oct 06 12:34:37 teaching-srv sshd[4451]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 12:34:38 teaching-srv sshd[4436]: Failed password for fraser from 10.42.8.89 port 53639 ssh2
+Oct 06 12:34:44 teaching-srv sshd[4436]: Accepted password for fraser from 10.42.8.89 port 53639 ssh2
+Oct 06 12:34:45 teaching-srv sshd[4436]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 12:35:12 teaching-srv sshd[4451]: Received disconnect from 10.42.8.26 port 41176:11: disconnected by user
+Oct 06 12:35:12 teaching-srv sshd[4451]: Disconnected from user backup 10.42.8.26 port 41176
+Oct 06 12:35:13 teaching-srv sshd[4451]: pam_unix(sshd:session): session closed for user backup
+Oct 06 12:35:22 teaching-srv sshd[4265]: Received disconnect from 10.42.8.44 port 57991:11: disconnected by user
+Oct 06 12:35:22 teaching-srv sshd[4265]: Disconnected from user diana 10.42.8.44 port 57991
+Oct 06 12:35:23 teaching-srv sshd[4265]: pam_unix(sshd:session): session closed for user diana
+Oct 06 12:38:50 teaching-srv sshd[4436]: Received disconnect from 10.42.8.89 port 53639:11: disconnected by user
+Oct 06 12:38:50 teaching-srv sshd[4436]: Disconnected from user fraser 10.42.8.89 port 53639
+Oct 06 12:38:51 teaching-srv sshd[4436]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 12:52:10 teaching-srv sshd[4484]: Connection from 10.42.8.77 port 48774 on 10.42.0.10 port 22 rdomain ""
+Oct 06 12:52:12 teaching-srv sshd[4484]: Accepted publickey for bob from 10.42.8.77 port 48774 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 12:52:13 teaching-srv sshd[4484]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 12:59:26 teaching-srv sshd[4430]: Connection from 192.0.2.81 port 35123 on 10.42.0.10 port 22 rdomain ""
+Oct 06 12:59:28 teaching-srv sshd[4430]: Accepted publickey for lecturer from 192.0.2.81 port 35123 ssh2: ED25519 SHA256:Oq1P0g4ZpuO87W9D9NHGddGUqmguapJ9RruZL/EbQcv
+Oct 06 12:59:29 teaching-srv sshd[4430]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 13:01:56 teaching-srv sshd[4484]: Received disconnect from 10.42.8.77 port 48774:11: disconnected by user
+Oct 06 13:01:56 teaching-srv sshd[4484]: Disconnected from user bob 10.42.8.77 port 48774
+Oct 06 13:01:57 teaching-srv sshd[4484]: pam_unix(sshd:session): session closed for user bob
+Oct 06 13:02:58 teaching-srv sshd[4439]: Connection from 10.42.8.12 port 49507 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:03:00 teaching-srv sshd[4439]: Accepted publickey for bob from 10.42.8.12 port 49507 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 13:03:01 teaching-srv sshd[4439]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 13:09:26 teaching-srv sshd[4430]: Received disconnect from 192.0.2.81 port 35123:11: disconnected by user
+Oct 06 13:09:26 teaching-srv sshd[4430]: Disconnected from user lecturer 192.0.2.81 port 35123
+Oct 06 13:09:27 teaching-srv sshd[4430]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 13:09:57 teaching-srv sshd[4427]: Connection from 203.0.113.19 port 62786 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:09:59 teaching-srv sshd[4427]: Accepted publickey for grace from 203.0.113.19 port 62786 ssh2: ED25519 SHA256:1Y5LMyvikIBhFKTxVetPOccXfOA5xZYoKjdJdQW+R8o
+Oct 06 13:10:00 teaching-srv sshd[4427]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 13:11:58 teaching-srv sshd[4439]: Received disconnect from 10.42.8.12 port 49507:11: disconnected by user
+Oct 06 13:11:58 teaching-srv sshd[4439]: Disconnected from user bob 10.42.8.12 port 49507
+Oct 06 13:11:59 teaching-srv sshd[4439]: pam_unix(sshd:session): session closed for user bob
+Oct 06 13:15:09 teaching-srv sshd[4214]: Connection from 10.42.8.21 port 48332 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:15:11 teaching-srv sshd[4214]: Accepted publickey for grace from 10.42.8.21 port 48332 ssh2: ED25519 SHA256:1Y5LMyvikIBhFKTxVetPOccXfOA5xZYoKjdJdQW+R8o
+Oct 06 13:15:12 teaching-srv sshd[4214]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 13:15:13 teaching-srv sshd[4427]: Received disconnect from 203.0.113.19 port 62786:11: disconnected by user
+Oct 06 13:15:13 teaching-srv sshd[4427]: Disconnected from user grace 203.0.113.19 port 62786
+Oct 06 13:15:14 teaching-srv sshd[4427]: pam_unix(sshd:session): session closed for user grace
+Oct 06 13:17:15 teaching-srv sshd[4214]: Received disconnect from 10.42.8.21 port 48332:11: disconnected by user
+Oct 06 13:17:15 teaching-srv sshd[4214]: Disconnected from user grace 10.42.8.21 port 48332
+Oct 06 13:17:16 teaching-srv sshd[4214]: pam_unix(sshd:session): session closed for user grace
+Oct 06 13:17:48 teaching-srv sshd[4208]: Connection from 10.42.8.89 port 62820 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:17:50 teaching-srv sshd[4208]: Accepted password for eva from 10.42.8.89 port 62820 ssh2
+Oct 06 13:17:51 teaching-srv sshd[4208]: pam_unix(sshd:session): session opened for user eva(uid=1005) by (uid=0)
+Oct 06 13:19:26 teaching-srv sshd[4163]: Connection from 192.0.2.81 port 60751 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:19:28 teaching-srv sshd[4163]: Accepted password for hassan from 192.0.2.81 port 60751 ssh2
+Oct 06 13:19:29 teaching-srv sshd[4163]: pam_unix(sshd:session): session opened for user hassan(uid=1008) by (uid=0)
+Oct 06 13:22:42 teaching-srv sshd[4163]: Received disconnect from 192.0.2.81 port 60751:11: disconnected by user
+Oct 06 13:22:42 teaching-srv sshd[4163]: Disconnected from user hassan 192.0.2.81 port 60751
+Oct 06 13:22:43 teaching-srv sshd[4163]: pam_unix(sshd:session): session closed for user hassan
+Oct 06 13:24:44 teaching-srv sshd[4199]: Connection from 192.0.2.24 port 46461 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:24:46 teaching-srv sshd[4199]: Accepted publickey for hassan from 192.0.2.24 port 46461 ssh2: ED25519 SHA256:IWbtUXsPVPtvkGR0ZQMo4dV/HvbROS3C1MW/QiwsgMf
+Oct 06 13:24:47 teaching-srv sshd[4199]: pam_unix(sshd:session): session opened for user hassan(uid=1008) by (uid=0)
+Oct 06 13:25:34 teaching-srv sshd[4208]: Received disconnect from 10.42.8.89 port 62820:11: disconnected by user
+Oct 06 13:25:34 teaching-srv sshd[4208]: Disconnected from user eva 10.42.8.89 port 62820
+Oct 06 13:25:35 teaching-srv sshd[4208]: pam_unix(sshd:session): session closed for user eva
+Oct 06 13:30:27 teaching-srv sshd[4199]: Received disconnect from 192.0.2.24 port 46461:11: disconnected by user
+Oct 06 13:30:27 teaching-srv sshd[4199]: Disconnected from user hassan 192.0.2.24 port 46461
+Oct 06 13:30:28 teaching-srv sshd[4199]: pam_unix(sshd:session): session closed for user hassan
+Oct 06 13:31:32 teaching-srv sshd[4250]: Connection from 10.42.8.31 port 45067 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:31:34 teaching-srv sshd[4250]: Accepted password for bob from 10.42.8.31 port 45067 ssh2
+Oct 06 13:31:35 teaching-srv sshd[4250]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 13:36:01 teaching-srv sshd[4310]: Connection from 10.42.8.26 port 44716 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:36:03 teaching-srv sshd[4310]: Accepted password for grace from 10.42.8.26 port 44716 ssh2
+Oct 06 13:36:04 teaching-srv sshd[4310]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 13:37:38 teaching-srv sshd[4133]: Connection from 10.42.8.21 port 46887 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:37:40 teaching-srv sshd[4133]: Accepted publickey for hassan from 10.42.8.21 port 46887 ssh2: ED25519 SHA256:IWbtUXsPVPtvkGR0ZQMo4dV/HvbROS3C1MW/QiwsgMf
+Oct 06 13:37:41 teaching-srv sshd[4133]: pam_unix(sshd:session): session opened for user hassan(uid=1008) by (uid=0)
+Oct 06 13:38:41 teaching-srv sshd[4406]: Connection from 10.42.8.77 port 48416 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:38:43 teaching-srv sshd[4406]: Failed password for eva from 10.42.8.77 port 48416 ssh2
+Oct 06 13:38:48 teaching-srv sshd[4406]: Accepted password for eva from 10.42.8.77 port 48416 ssh2
+Oct 06 13:38:49 teaching-srv sshd[4406]: pam_unix(sshd:session): session opened for user eva(uid=1005) by (uid=0)
+Oct 06 13:38:51 teaching-srv sshd[4205]: Connection from 10.42.8.12 port 42589 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:38:53 teaching-srv sshd[4205]: Accepted publickey for hassan from 10.42.8.12 port 42589 ssh2: ED25519 SHA256:IWbtUXsPVPtvkGR0ZQMo4dV/HvbROS3C1MW/QiwsgMf
+Oct 06 13:38:54 teaching-srv sshd[4205]: pam_unix(sshd:session): session opened for user hassan(uid=1008) by (uid=0)
+Oct 06 13:39:31 teaching-srv sshd[4250]: Received disconnect from 10.42.8.31 port 45067:11: disconnected by user
+Oct 06 13:39:31 teaching-srv sshd[4250]: Disconnected from user bob 10.42.8.31 port 45067
+Oct 06 13:39:32 teaching-srv sshd[4250]: pam_unix(sshd:session): session closed for user bob
+Oct 06 13:39:48 teaching-srv sshd[4364]: Connection from 10.42.8.58 port 41660 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:39:50 teaching-srv sshd[4364]: Accepted password for charlie from 10.42.8.58 port 41660 ssh2
+Oct 06 13:39:51 teaching-srv sshd[4364]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 13:41:11 teaching-srv sshd[4259]: Connection from 10.42.8.17 port 40461 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:41:13 teaching-srv sshd[4259]: Failed password for alice from 10.42.8.17 port 40461 ssh2
+Oct 06 13:41:17 teaching-srv sshd[4259]: Failed password for alice from 10.42.8.17 port 40461 ssh2
+Oct 06 13:41:26 teaching-srv sshd[4259]: Accepted password for alice from 10.42.8.17 port 40461 ssh2
+Oct 06 13:41:27 teaching-srv sshd[4259]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Oct 06 13:43:30 teaching-srv sshd[4133]: Received disconnect from 10.42.8.21 port 46887:11: disconnected by user
+Oct 06 13:43:30 teaching-srv sshd[4133]: Disconnected from user hassan 10.42.8.21 port 46887
+Oct 06 13:43:31 teaching-srv sshd[4133]: pam_unix(sshd:session): session closed for user hassan
+Oct 06 13:43:35 teaching-srv sshd[4406]: Received disconnect from 10.42.8.77 port 48416:11: disconnected by user
+Oct 06 13:43:35 teaching-srv sshd[4406]: Disconnected from user eva 10.42.8.77 port 48416
+Oct 06 13:43:36 teaching-srv sshd[4406]: pam_unix(sshd:session): session closed for user eva
+Oct 06 13:44:01 teaching-srv sshd[4160]: Connection from 10.42.8.77 port 64508 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:44:03 teaching-srv sshd[4160]: Accepted publickey for lecturer from 10.42.8.77 port 64508 ssh2: ED25519 SHA256:Oq1P0g4ZpuO87W9D9NHGddGUqmguapJ9RruZL/EbQcv
+Oct 06 13:44:04 teaching-srv sshd[4160]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 13:44:18 teaching-srv sshd[4109]: Connection from 10.42.8.26 port 62366 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:44:20 teaching-srv sshd[4109]: Accepted password for fraser from 10.42.8.26 port 62366 ssh2
+Oct 06 13:44:21 teaching-srv sshd[4109]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 13:44:26 teaching-srv sshd[4241]: Connection from 198.51.100.42 port 61679 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:44:28 teaching-srv sshd[4241]: Failed password for charlie from 198.51.100.42 port 61679 ssh2
+Oct 06 13:44:34 teaching-srv sshd[4241]: Failed password for charlie from 198.51.100.42 port 61679 ssh2
+Oct 06 13:44:41 teaching-srv sshd[4241]: Accepted password for charlie from 198.51.100.42 port 61679 ssh2
+Oct 06 13:44:42 teaching-srv sshd[4241]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 13:45:57 teaching-srv sshd[4364]: Received disconnect from 10.42.8.58 port 41660:11: disconnected by user
+Oct 06 13:45:57 teaching-srv sshd[4364]: Disconnected from user charlie 10.42.8.58 port 41660
+Oct 06 13:45:58 teaching-srv sshd[4364]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 13:46:04 teaching-srv sshd[4241]: Received disconnect from 198.51.100.42 port 61679:11: disconnected by user
+Oct 06 13:46:04 teaching-srv sshd[4241]: Disconnected from user charlie 198.51.100.42 port 61679
+Oct 06 13:46:04 teaching-srv sshd[4457]: Connection from 10.42.8.21 port 58462 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:46:05 teaching-srv sshd[4241]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 13:46:06 teaching-srv sshd[4457]: Accepted publickey for grace from 10.42.8.21 port 58462 ssh2: ED25519 SHA256:1Y5LMyvikIBhFKTxVetPOccXfOA5xZYoKjdJdQW+R8o
+Oct 06 13:46:07 teaching-srv sshd[4457]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 13:46:25 teaching-srv sshd[4310]: Received disconnect from 10.42.8.26 port 44716:11: disconnected by user
+Oct 06 13:46:25 teaching-srv sshd[4310]: Disconnected from user grace 10.42.8.26 port 44716
+Oct 06 13:46:26 teaching-srv sshd[4310]: pam_unix(sshd:session): session closed for user grace
+Oct 06 13:46:33 teaching-srv sshd[4160]: Received disconnect from 10.42.8.77 port 64508:11: disconnected by user
+Oct 06 13:46:33 teaching-srv sshd[4160]: Disconnected from user lecturer 10.42.8.77 port 64508
+Oct 06 13:46:34 teaching-srv sshd[4160]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 13:46:40 teaching-srv sshd[4205]: Received disconnect from 10.42.8.12 port 42589:11: disconnected by user
+Oct 06 13:46:40 teaching-srv sshd[4205]: Disconnected from user hassan 10.42.8.12 port 42589
+Oct 06 13:46:41 teaching-srv sshd[4205]: pam_unix(sshd:session): session closed for user hassan
+Oct 06 13:50:34 teaching-srv sshd[4259]: Received disconnect from 10.42.8.17 port 40461:11: disconnected by user
+Oct 06 13:50:34 teaching-srv sshd[4259]: Disconnected from user alice 10.42.8.17 port 40461
+Oct 06 13:50:35 teaching-srv sshd[4259]: pam_unix(sshd:session): session closed for user alice
+Oct 06 13:51:20 teaching-srv sshd[4352]: Connection from 10.42.8.77 port 35444 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:51:22 teaching-srv sshd[4352]: Accepted publickey for bob from 10.42.8.77 port 35444 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 13:51:23 teaching-srv sshd[4352]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 13:52:26 teaching-srv sshd[4193]: Connection from 10.42.8.26 port 53363 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:52:28 teaching-srv sshd[4193]: Accepted password for alice from 10.42.8.26 port 53363 ssh2
+Oct 06 13:52:29 teaching-srv sshd[4193]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Oct 06 13:52:41 teaching-srv sshd[4109]: Received disconnect from 10.42.8.26 port 62366:11: disconnected by user
+Oct 06 13:52:41 teaching-srv sshd[4109]: Disconnected from user fraser 10.42.8.26 port 62366
+Oct 06 13:52:42 teaching-srv sshd[4109]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 13:52:53 teaching-srv sshd[4457]: Received disconnect from 10.42.8.21 port 58462:11: disconnected by user
+Oct 06 13:52:53 teaching-srv sshd[4457]: Disconnected from user grace 10.42.8.21 port 58462
+Oct 06 13:52:54 teaching-srv sshd[4457]: pam_unix(sshd:session): session closed for user grace
+Oct 06 13:52:59 teaching-srv sshd[4352]: Received disconnect from 10.42.8.77 port 35444:11: disconnected by user
+Oct 06 13:52:59 teaching-srv sshd[4352]: Disconnected from user bob 10.42.8.77 port 35444
+Oct 06 13:53:00 teaching-srv sshd[4352]: pam_unix(sshd:session): session closed for user bob
+Oct 06 13:53:40 teaching-srv sshd[4193]: Received disconnect from 10.42.8.26 port 53363:11: disconnected by user
+Oct 06 13:53:40 teaching-srv sshd[4193]: Disconnected from user alice 10.42.8.26 port 53363
+Oct 06 13:53:41 teaching-srv sshd[4193]: pam_unix(sshd:session): session closed for user alice
+Oct 06 13:54:18 teaching-srv sshd[4469]: Connection from 192.0.2.24 port 52018 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:54:20 teaching-srv sshd[4469]: Accepted password for fraser from 192.0.2.24 port 52018 ssh2
+Oct 06 13:54:21 teaching-srv sshd[4469]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 13:58:48 teaching-srv sshd[4418]: Connection from 10.42.8.31 port 38408 on 10.42.0.10 port 22 rdomain ""
+Oct 06 13:58:50 teaching-srv sshd[4418]: Failed password for alice from 10.42.8.31 port 38408 ssh2
+Oct 06 13:58:58 teaching-srv sshd[4418]: Accepted password for alice from 10.42.8.31 port 38408 ssh2
+Oct 06 13:58:59 teaching-srv sshd[4418]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Oct 06 14:00:13 teaching-srv sshd[4100]: Connection from 10.42.8.63 port 46519 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:00:15 teaching-srv sshd[4100]: Accepted password for fraser from 10.42.8.63 port 46519 ssh2
+Oct 06 14:00:16 teaching-srv sshd[4100]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 14:00:47 teaching-srv sshd[4358]: Connection from 10.42.8.89 port 60860 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:00:49 teaching-srv sshd[4358]: Accepted publickey for lecturer from 10.42.8.89 port 60860 ssh2: ED25519 SHA256:Oq1P0g4ZpuO87W9D9NHGddGUqmguapJ9RruZL/EbQcv
+Oct 06 14:00:50 teaching-srv sshd[4358]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 14:03:57 teaching-srv sshd[4358]: Received disconnect from 10.42.8.89 port 60860:11: disconnected by user
+Oct 06 14:03:57 teaching-srv sshd[4358]: Disconnected from user lecturer 10.42.8.89 port 60860
+Oct 06 14:03:58 teaching-srv sshd[4358]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 14:04:46 teaching-srv sshd[4424]: Connection from 192.0.2.24 port 51090 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:04:48 teaching-srv sshd[4424]: Accepted publickey for lecturer from 192.0.2.24 port 51090 ssh2: ED25519 SHA256:Oq1P0g4ZpuO87W9D9NHGddGUqmguapJ9RruZL/EbQcv
+Oct 06 14:04:49 teaching-srv sshd[4424]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 14:04:49 teaching-srv sshd[4469]: Received disconnect from 192.0.2.24 port 52018:11: disconnected by user
+Oct 06 14:04:49 teaching-srv sshd[4469]: Disconnected from user fraser 192.0.2.24 port 52018
+Oct 06 14:04:50 teaching-srv sshd[4469]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 14:05:54 teaching-srv sshd[4418]: Received disconnect from 10.42.8.31 port 38408:11: disconnected by user
+Oct 06 14:05:54 teaching-srv sshd[4418]: Disconnected from user alice 10.42.8.31 port 38408
+Oct 06 14:05:55 teaching-srv sshd[4418]: pam_unix(sshd:session): session closed for user alice
+Oct 06 14:08:45 teaching-srv sshd[4388]: Connection from 198.51.100.42 port 45910 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:08:47 teaching-srv sshd[4388]: Accepted publickey for hassan from 198.51.100.42 port 45910 ssh2: ED25519 SHA256:IWbtUXsPVPtvkGR0ZQMo4dV/HvbROS3C1MW/QiwsgMf
+Oct 06 14:08:48 teaching-srv sshd[4388]: pam_unix(sshd:session): session opened for user hassan(uid=1008) by (uid=0)
+Oct 06 14:09:36 teaching-srv sshd[4100]: Received disconnect from 10.42.8.63 port 46519:11: disconnected by user
+Oct 06 14:09:36 teaching-srv sshd[4100]: Disconnected from user fraser 10.42.8.63 port 46519
+Oct 06 14:09:37 teaching-srv sshd[4100]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 14:13:26 teaching-srv sshd[4424]: Received disconnect from 192.0.2.24 port 51090:11: disconnected by user
+Oct 06 14:13:26 teaching-srv sshd[4424]: Disconnected from user lecturer 192.0.2.24 port 51090
+Oct 06 14:13:27 teaching-srv sshd[4424]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 14:16:59 teaching-srv sshd[4154]: Connection from 10.42.8.63 port 52140 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:17:01 teaching-srv sshd[4154]: Accepted password for bob from 10.42.8.63 port 52140 ssh2
+Oct 06 14:17:02 teaching-srv sshd[4154]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 14:18:10 teaching-srv sshd[4388]: Received disconnect from 198.51.100.42 port 45910:11: disconnected by user
+Oct 06 14:18:10 teaching-srv sshd[4388]: Disconnected from user hassan 198.51.100.42 port 45910
+Oct 06 14:18:11 teaching-srv sshd[4388]: pam_unix(sshd:session): session closed for user hassan
+Oct 06 14:18:59 teaching-srv sshd[4271]: Connection from 192.0.2.24 port 55752 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:19:01 teaching-srv sshd[4271]: Accepted publickey for eva from 192.0.2.24 port 55752 ssh2: ED25519 SHA256:D2hYwjjgagq99PgKmkDJhOuuKor2J8iR2VQq73StO6t
+Oct 06 14:19:02 teaching-srv sshd[4271]: pam_unix(sshd:session): session opened for user eva(uid=1005) by (uid=0)
+Oct 06 14:20:37 teaching-srv sshd[4271]: Received disconnect from 192.0.2.24 port 55752:11: disconnected by user
+Oct 06 14:20:37 teaching-srv sshd[4271]: Disconnected from user eva 192.0.2.24 port 55752
+Oct 06 14:20:38 teaching-srv sshd[4271]: pam_unix(sshd:session): session closed for user eva
+Oct 06 14:22:17 teaching-srv sshd[4154]: Received disconnect from 10.42.8.63 port 52140:11: disconnected by user
+Oct 06 14:22:17 teaching-srv sshd[4154]: Disconnected from user bob 10.42.8.63 port 52140
+Oct 06 14:22:18 teaching-srv sshd[4154]: pam_unix(sshd:session): session closed for user bob
+Oct 06 14:24:57 teaching-srv sshd[4379]: Connection from 10.42.8.21 port 38287 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:24:59 teaching-srv sshd[4379]: Accepted publickey for diana from 10.42.8.21 port 38287 ssh2: ED25519 SHA256:3S4wUG+hXYH2AYlDDHFmqbj547eijtB7XOEOocjamMr
+Oct 06 14:25:00 teaching-srv sshd[4379]: pam_unix(sshd:session): session opened for user diana(uid=1004) by (uid=0)
+Oct 06 14:25:35 teaching-srv sshd[4493]: Connection from 198.51.100.42 port 42306 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:25:37 teaching-srv sshd[4493]: Accepted publickey for bob from 198.51.100.42 port 42306 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 14:25:38 teaching-srv sshd[4493]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 14:26:45 teaching-srv sshd[4268]: Connection from 198.51.100.42 port 56287 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:26:47 teaching-srv sshd[4268]: Accepted password for charlie from 198.51.100.42 port 56287 ssh2
+Oct 06 14:26:48 teaching-srv sshd[4268]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 14:29:32 teaching-srv sshd[4268]: Received disconnect from 198.51.100.42 port 56287:11: disconnected by user
+Oct 06 14:29:32 teaching-srv sshd[4268]: Disconnected from user charlie 198.51.100.42 port 56287
+Oct 06 14:29:33 teaching-srv sshd[4268]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 14:29:54 teaching-srv sshd[4478]: Connection from 10.42.8.12 port 36334 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:29:56 teaching-srv sshd[4478]: Accepted publickey for backup from 10.42.8.12 port 36334 ssh2: ED25519 SHA256:85aWkB2Az/QveAbL6Ua6EaBL6fLj0tLS1Xx0zgIyNnc
+Oct 06 14:29:57 teaching-srv sshd[4478]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 14:31:35 teaching-srv sshd[4478]: Received disconnect from 10.42.8.12 port 36334:11: disconnected by user
+Oct 06 14:31:35 teaching-srv sshd[4478]: Disconnected from user backup 10.42.8.12 port 36334
+Oct 06 14:31:36 teaching-srv sshd[4478]: pam_unix(sshd:session): session closed for user backup
+Oct 06 14:31:58 teaching-srv sshd[4493]: Received disconnect from 198.51.100.42 port 42306:11: disconnected by user
+Oct 06 14:31:58 teaching-srv sshd[4493]: Disconnected from user bob 198.51.100.42 port 42306
+Oct 06 14:31:59 teaching-srv sshd[4493]: pam_unix(sshd:session): session closed for user bob
+Oct 06 14:33:31 teaching-srv sshd[4379]: Received disconnect from 10.42.8.21 port 38287:11: disconnected by user
+Oct 06 14:33:31 teaching-srv sshd[4379]: Disconnected from user diana 10.42.8.21 port 38287
+Oct 06 14:33:32 teaching-srv sshd[4379]: pam_unix(sshd:session): session closed for user diana
+Oct 06 14:35:32 teaching-srv sshd[4382]: Connection from 10.42.8.63 port 56671 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:35:34 teaching-srv sshd[4382]: Accepted password for grace from 10.42.8.63 port 56671 ssh2
+Oct 06 14:35:35 teaching-srv sshd[4382]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 14:44:14 teaching-srv sshd[4382]: Received disconnect from 10.42.8.63 port 56671:11: disconnected by user
+Oct 06 14:44:14 teaching-srv sshd[4382]: Disconnected from user grace 10.42.8.63 port 56671
+Oct 06 14:44:15 teaching-srv sshd[4382]: pam_unix(sshd:session): session closed for user grace
+Oct 06 14:45:40 teaching-srv sshd[4409]: Connection from 10.42.8.31 port 37386 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:45:42 teaching-srv sshd[4409]: Accepted publickey for diana from 10.42.8.31 port 37386 ssh2: ED25519 SHA256:3S4wUG+hXYH2AYlDDHFmqbj547eijtB7XOEOocjamMr
+Oct 06 14:45:43 teaching-srv sshd[4409]: pam_unix(sshd:session): session opened for user diana(uid=1004) by (uid=0)
+Oct 06 14:48:51 teaching-srv sshd[4355]: Connection from 10.42.8.58 port 52045 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:48:53 teaching-srv sshd[4355]: Accepted publickey for lecturer from 10.42.8.58 port 52045 ssh2: ED25519 SHA256:Oq1P0g4ZpuO87W9D9NHGddGUqmguapJ9RruZL/EbQcv
+Oct 06 14:48:54 teaching-srv sshd[4355]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 14:53:58 teaching-srv sshd[4394]: Connection from 10.42.8.17 port 51002 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:54:00 teaching-srv sshd[4394]: Accepted publickey for charlie from 10.42.8.17 port 51002 ssh2: ED25519 SHA256:kpNIciudWDf0lhjZ9iG04k0jdV9WHcI0hPacrC/MJri
+Oct 06 14:54:01 teaching-srv sshd[4394]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 14:54:02 teaching-srv sshd[4139]: Connection from 10.42.8.17 port 53669 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:54:04 teaching-srv sshd[4139]: Accepted publickey for grace from 10.42.8.17 port 53669 ssh2: ED25519 SHA256:1Y5LMyvikIBhFKTxVetPOccXfOA5xZYoKjdJdQW+R8o
+Oct 06 14:54:05 teaching-srv sshd[4139]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 14:55:01 teaching-srv sshd[4289]: Connection from 192.0.2.81 port 63681 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:55:03 teaching-srv sshd[4289]: Accepted password for lecturer from 192.0.2.81 port 63681 ssh2
+Oct 06 14:55:04 teaching-srv sshd[4289]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 14:55:18 teaching-srv sshd[4409]: Received disconnect from 10.42.8.31 port 37386:11: disconnected by user
+Oct 06 14:55:18 teaching-srv sshd[4409]: Disconnected from user diana 10.42.8.31 port 37386
+Oct 06 14:55:19 teaching-srv sshd[4409]: pam_unix(sshd:session): session closed for user diana
+Oct 06 14:55:35 teaching-srv sshd[4313]: Connection from 10.42.8.44 port 35186 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:55:35 teaching-srv sshd[4355]: Received disconnect from 10.42.8.58 port 52045:11: disconnected by user
+Oct 06 14:55:35 teaching-srv sshd[4355]: Disconnected from user lecturer 10.42.8.58 port 52045
+Oct 06 14:55:36 teaching-srv sshd[4355]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 14:55:37 teaching-srv sshd[4313]: Accepted publickey for eva from 10.42.8.44 port 35186 ssh2: ED25519 SHA256:D2hYwjjgagq99PgKmkDJhOuuKor2J8iR2VQq73StO6t
+Oct 06 14:55:38 teaching-srv sshd[4313]: pam_unix(sshd:session): session opened for user eva(uid=1005) by (uid=0)
+Oct 06 14:56:39 teaching-srv sshd[4139]: Received disconnect from 10.42.8.17 port 53669:11: disconnected by user
+Oct 06 14:56:39 teaching-srv sshd[4139]: Disconnected from user grace 10.42.8.17 port 53669
+Oct 06 14:56:40 teaching-srv sshd[4139]: pam_unix(sshd:session): session closed for user grace
+Oct 06 14:56:46 teaching-srv sshd[4394]: Received disconnect from 10.42.8.17 port 51002:11: disconnected by user
+Oct 06 14:56:46 teaching-srv sshd[4394]: Disconnected from user charlie 10.42.8.17 port 51002
+Oct 06 14:56:47 teaching-srv sshd[4394]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 14:57:06 teaching-srv sshd[4262]: Connection from 203.0.113.19 port 50629 on 10.42.0.10 port 22 rdomain ""
+Oct 06 14:57:08 teaching-srv sshd[4262]: Accepted publickey for lecturer from 203.0.113.19 port 50629 ssh2: ED25519 SHA256:Oq1P0g4ZpuO87W9D9NHGddGUqmguapJ9RruZL/EbQcv
+Oct 06 14:57:09 teaching-srv sshd[4262]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 15:01:09 teaching-srv sshd[4151]: Connection from 10.42.8.58 port 40462 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:01:11 teaching-srv sshd[4151]: Accepted publickey for bob from 10.42.8.58 port 40462 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 15:01:12 teaching-srv sshd[4151]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 15:03:36 teaching-srv sshd[4262]: Received disconnect from 203.0.113.19 port 50629:11: disconnected by user
+Oct 06 15:03:36 teaching-srv sshd[4262]: Disconnected from user lecturer 203.0.113.19 port 50629
+Oct 06 15:03:37 teaching-srv sshd[4262]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 15:04:32 teaching-srv sshd[4289]: Received disconnect from 192.0.2.81 port 63681:11: disconnected by user
+Oct 06 15:04:32 teaching-srv sshd[4289]: Disconnected from user lecturer 192.0.2.81 port 63681
+Oct 06 15:04:33 teaching-srv sshd[4289]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 15:04:38 teaching-srv sshd[4295]: Connection from 10.42.8.12 port 38752 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:04:40 teaching-srv sshd[4295]: Accepted password for backup from 10.42.8.12 port 38752 ssh2
+Oct 06 15:04:41 teaching-srv sshd[4295]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 15:05:13 teaching-srv sshd[4313]: Received disconnect from 10.42.8.44 port 35186:11: disconnected by user
+Oct 06 15:05:13 teaching-srv sshd[4313]: Disconnected from user eva 10.42.8.44 port 35186
+Oct 06 15:05:14 teaching-srv sshd[4313]: pam_unix(sshd:session): session closed for user eva
+Oct 06 15:08:08 teaching-srv sshd[4295]: Received disconnect from 10.42.8.12 port 38752:11: disconnected by user
+Oct 06 15:08:08 teaching-srv sshd[4295]: Disconnected from user backup 10.42.8.12 port 38752
+Oct 06 15:08:09 teaching-srv sshd[4295]: pam_unix(sshd:session): session closed for user backup
+Oct 06 15:09:18 teaching-srv sshd[4466]: Connection from 192.0.2.24 port 36386 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:09:20 teaching-srv sshd[4466]: Accepted password for diana from 192.0.2.24 port 36386 ssh2
+Oct 06 15:09:21 teaching-srv sshd[4466]: pam_unix(sshd:session): session opened for user diana(uid=1004) by (uid=0)
+Oct 06 15:10:50 teaching-srv sshd[4151]: Received disconnect from 10.42.8.58 port 40462:11: disconnected by user
+Oct 06 15:10:50 teaching-srv sshd[4151]: Disconnected from user bob 10.42.8.58 port 40462
+Oct 06 15:10:51 teaching-srv sshd[4151]: pam_unix(sshd:session): session closed for user bob
+Oct 06 15:11:18 teaching-srv sshd[4505]: Connection from 192.0.2.81 port 61725 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:11:20 teaching-srv sshd[4505]: Accepted publickey for eva from 192.0.2.81 port 61725 ssh2: ED25519 SHA256:D2hYwjjgagq99PgKmkDJhOuuKor2J8iR2VQq73StO6t
+Oct 06 15:11:21 teaching-srv sshd[4505]: pam_unix(sshd:session): session opened for user eva(uid=1005) by (uid=0)
+Oct 06 15:12:02 teaching-srv sshd[4466]: Received disconnect from 192.0.2.24 port 36386:11: disconnected by user
+Oct 06 15:12:02 teaching-srv sshd[4466]: Disconnected from user diana 192.0.2.24 port 36386
+Oct 06 15:12:03 teaching-srv sshd[4466]: pam_unix(sshd:session): session closed for user diana
+Oct 06 15:13:58 teaching-srv sshd[4505]: Received disconnect from 192.0.2.81 port 61725:11: disconnected by user
+Oct 06 15:13:58 teaching-srv sshd[4505]: Disconnected from user eva 192.0.2.81 port 61725
+Oct 06 15:13:59 teaching-srv sshd[4505]: pam_unix(sshd:session): session closed for user eva
+Oct 06 15:14:03 teaching-srv sshd[4106]: Connection from 10.42.8.17 port 42034 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:14:05 teaching-srv sshd[4106]: Accepted password for grace from 10.42.8.17 port 42034 ssh2
+Oct 06 15:14:06 teaching-srv sshd[4106]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 15:17:55 teaching-srv sshd[4280]: Connection from 10.42.8.77 port 59310 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:17:57 teaching-srv sshd[4280]: Accepted password for lecturer from 10.42.8.77 port 59310 ssh2
+Oct 06 15:17:58 teaching-srv sshd[4280]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 15:19:26 teaching-srv sshd[4463]: Connection from 10.42.8.31 port 43088 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:19:28 teaching-srv sshd[4463]: Accepted publickey for bob from 10.42.8.31 port 43088 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 15:19:29 teaching-srv sshd[4463]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 15:20:08 teaching-srv sshd[4463]: Received disconnect from 10.42.8.31 port 43088:11: disconnected by user
+Oct 06 15:20:08 teaching-srv sshd[4463]: Disconnected from user bob 10.42.8.31 port 43088
+Oct 06 15:20:09 teaching-srv sshd[4463]: pam_unix(sshd:session): session closed for user bob
+Oct 06 15:20:31 teaching-srv sshd[4373]: Connection from 10.42.8.77 port 56406 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:20:33 teaching-srv sshd[4373]: Accepted publickey for bob from 10.42.8.77 port 56406 ssh2: ED25519 SHA256:rd8HPiBir3H/hD7UIk3DR/y5FU/1cM3p7jMrXMZ0n00
+Oct 06 15:20:34 teaching-srv sshd[4373]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+Oct 06 15:20:51 teaching-srv sshd[4391]: Connection from 10.42.8.31 port 44743 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:20:53 teaching-srv sshd[4391]: Accepted publickey for diana from 10.42.8.31 port 44743 ssh2: ED25519 SHA256:3S4wUG+hXYH2AYlDDHFmqbj547eijtB7XOEOocjamMr
+Oct 06 15:20:54 teaching-srv sshd[4391]: pam_unix(sshd:session): session opened for user diana(uid=1004) by (uid=0)
+Oct 06 15:21:12 teaching-srv sshd[4238]: Connection from 10.42.8.12 port 64162 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:21:14 teaching-srv sshd[4238]: Accepted publickey for fraser from 10.42.8.12 port 64162 ssh2: ED25519 SHA256:uC9jvOgY+j0QsDrtvtM156tX5FqdHMiKPxc9HyIIBEq
+Oct 06 15:21:15 teaching-srv sshd[4238]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 15:22:52 teaching-srv sshd[4127]: Connection from 203.0.113.19 port 60454 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:22:54 teaching-srv sshd[4121]: Connection from 10.42.8.63 port 51600 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:22:54 teaching-srv sshd[4127]: Accepted publickey for hassan from 203.0.113.19 port 60454 ssh2: ED25519 SHA256:IWbtUXsPVPtvkGR0ZQMo4dV/HvbROS3C1MW/QiwsgMf
+Oct 06 15:22:55 teaching-srv sshd[4127]: pam_unix(sshd:session): session opened for user hassan(uid=1008) by (uid=0)
+Oct 06 15:22:56 teaching-srv sshd[4121]: Accepted password for hassan from 10.42.8.63 port 51600 ssh2
+Oct 06 15:22:57 teaching-srv sshd[4121]: pam_unix(sshd:session): session opened for user hassan(uid=1008) by (uid=0)
+Oct 06 15:23:51 teaching-srv sshd[4106]: Received disconnect from 10.42.8.17 port 42034:11: disconnected by user
+Oct 06 15:23:51 teaching-srv sshd[4106]: Disconnected from user grace 10.42.8.17 port 42034
+Oct 06 15:23:52 teaching-srv sshd[4106]: pam_unix(sshd:session): session closed for user grace
+Oct 06 15:24:17 teaching-srv sshd[4121]: Received disconnect from 10.42.8.63 port 51600:11: disconnected by user
+Oct 06 15:24:17 teaching-srv sshd[4121]: Disconnected from user hassan 10.42.8.63 port 51600
+Oct 06 15:24:18 teaching-srv sshd[4121]: pam_unix(sshd:session): session closed for user hassan
+Oct 06 15:24:31 teaching-srv sshd[4298]: Connection from 10.42.8.12 port 44423 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:24:33 teaching-srv sshd[4298]: Accepted password for hassan from 10.42.8.12 port 44423 ssh2
+Oct 06 15:24:34 teaching-srv sshd[4298]: pam_unix(sshd:session): session opened for user hassan(uid=1008) by (uid=0)
+Oct 06 15:25:10 teaching-srv sshd[4391]: Received disconnect from 10.42.8.31 port 44743:11: disconnected by user
+Oct 06 15:25:10 teaching-srv sshd[4391]: Disconnected from user diana 10.42.8.31 port 44743
+Oct 06 15:25:11 teaching-srv sshd[4391]: pam_unix(sshd:session): session closed for user diana
+Oct 06 15:26:56 teaching-srv sshd[4481]: Connection from 10.42.8.21 port 43866 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:26:58 teaching-srv sshd[4481]: Failed password for grace from 10.42.8.21 port 43866 ssh2
+Oct 06 15:27:04 teaching-srv sshd[4481]: Accepted password for grace from 10.42.8.21 port 43866 ssh2
+Oct 06 15:27:05 teaching-srv sshd[4481]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 15:27:52 teaching-srv sshd[4238]: Received disconnect from 10.42.8.12 port 64162:11: disconnected by user
+Oct 06 15:27:52 teaching-srv sshd[4238]: Disconnected from user fraser 10.42.8.12 port 64162
+Oct 06 15:27:53 teaching-srv sshd[4238]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 15:28:00 teaching-srv sshd[4280]: Received disconnect from 10.42.8.77 port 59310:11: disconnected by user
+Oct 06 15:28:00 teaching-srv sshd[4280]: Disconnected from user lecturer 10.42.8.77 port 59310
+Oct 06 15:28:01 teaching-srv sshd[4280]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 15:28:46 teaching-srv sshd[4481]: Received disconnect from 10.42.8.21 port 43866:11: disconnected by user
+Oct 06 15:28:46 teaching-srv sshd[4481]: Disconnected from user grace 10.42.8.21 port 43866
+Oct 06 15:28:47 teaching-srv sshd[4481]: pam_unix(sshd:session): session closed for user grace
+Oct 06 15:30:09 teaching-srv sshd[4127]: Received disconnect from 203.0.113.19 port 60454:11: disconnected by user
+Oct 06 15:30:09 teaching-srv sshd[4127]: Disconnected from user hassan 203.0.113.19 port 60454
+Oct 06 15:30:10 teaching-srv sshd[4127]: pam_unix(sshd:session): session closed for user hassan
+Oct 06 15:30:47 teaching-srv sshd[4373]: Received disconnect from 10.42.8.77 port 56406:11: disconnected by user
+Oct 06 15:30:47 teaching-srv sshd[4373]: Disconnected from user bob 10.42.8.77 port 56406
+Oct 06 15:30:48 teaching-srv sshd[4373]: pam_unix(sshd:session): session closed for user bob
+Oct 06 15:31:33 teaching-srv sshd[4472]: Connection from 10.42.8.31 port 45240 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:31:35 teaching-srv sshd[4472]: Accepted publickey for eva from 10.42.8.31 port 45240 ssh2: ED25519 SHA256:D2hYwjjgagq99PgKmkDJhOuuKor2J8iR2VQq73StO6t
+Oct 06 15:31:36 teaching-srv sshd[4472]: pam_unix(sshd:session): session opened for user eva(uid=1005) by (uid=0)
+Oct 06 15:33:40 teaching-srv sshd[4298]: Received disconnect from 10.42.8.12 port 44423:11: disconnected by user
+Oct 06 15:33:40 teaching-srv sshd[4298]: Disconnected from user hassan 10.42.8.12 port 44423
+Oct 06 15:33:41 teaching-srv sshd[4298]: pam_unix(sshd:session): session closed for user hassan
+Oct 06 15:35:28 teaching-srv sshd[4472]: Received disconnect from 10.42.8.31 port 45240:11: disconnected by user
+Oct 06 15:35:28 teaching-srv sshd[4472]: Disconnected from user eva 10.42.8.31 port 45240
+Oct 06 15:35:29 teaching-srv sshd[4472]: pam_unix(sshd:session): session closed for user eva
+Oct 06 15:38:31 teaching-srv sshd[4487]: Connection from 10.42.8.31 port 37578 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:38:33 teaching-srv sshd[4487]: Accepted publickey for backup from 10.42.8.31 port 37578 ssh2: ED25519 SHA256:85aWkB2Az/QveAbL6Ua6EaBL6fLj0tLS1Xx0zgIyNnc
+Oct 06 15:38:34 teaching-srv sshd[4487]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 15:39:40 teaching-srv sshd[4487]: Received disconnect from 10.42.8.31 port 37578:11: disconnected by user
+Oct 06 15:39:40 teaching-srv sshd[4487]: Disconnected from user backup 10.42.8.31 port 37578
+Oct 06 15:39:41 teaching-srv sshd[4487]: pam_unix(sshd:session): session closed for user backup
+Oct 06 15:39:55 teaching-srv sshd[4301]: Connection from 10.42.8.77 port 36401 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:39:57 teaching-srv sshd[4301]: Accepted publickey for lecturer from 10.42.8.77 port 36401 ssh2: ED25519 SHA256:Oq1P0g4ZpuO87W9D9NHGddGUqmguapJ9RruZL/EbQcv
+Oct 06 15:39:58 teaching-srv sshd[4301]: pam_unix(sshd:session): session opened for user lecturer(uid=1010) by (uid=0)
+Oct 06 15:43:58 teaching-srv sshd[4148]: Connection from 10.42.8.26 port 62954 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:44:00 teaching-srv sshd[4148]: Failed password for grace from 10.42.8.26 port 62954 ssh2
+Oct 06 15:44:04 teaching-srv sshd[4148]: Accepted password for grace from 10.42.8.26 port 62954 ssh2
+Oct 06 15:44:05 teaching-srv sshd[4148]: pam_unix(sshd:session): session opened for user grace(uid=1007) by (uid=0)
+Oct 06 15:44:51 teaching-srv sshd[4385]: Connection from 10.42.8.31 port 45947 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:44:53 teaching-srv sshd[4385]: Accepted publickey for charlie from 10.42.8.31 port 45947 ssh2: ED25519 SHA256:kpNIciudWDf0lhjZ9iG04k0jdV9WHcI0hPacrC/MJri
+Oct 06 15:44:54 teaching-srv sshd[4385]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 15:47:50 teaching-srv sshd[4502]: Connection from 192.0.2.81 port 42040 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:47:52 teaching-srv sshd[4502]: Accepted publickey for eva from 192.0.2.81 port 42040 ssh2: ED25519 SHA256:D2hYwjjgagq99PgKmkDJhOuuKor2J8iR2VQq73StO6t
+Oct 06 15:47:53 teaching-srv sshd[4502]: pam_unix(sshd:session): session opened for user eva(uid=1005) by (uid=0)
+Oct 06 15:48:08 teaching-srv sshd[4301]: Received disconnect from 10.42.8.77 port 36401:11: disconnected by user
+Oct 06 15:48:08 teaching-srv sshd[4301]: Disconnected from user lecturer 10.42.8.77 port 36401
+Oct 06 15:48:09 teaching-srv sshd[4301]: pam_unix(sshd:session): session closed for user lecturer
+Oct 06 15:48:11 teaching-srv sshd[4148]: Received disconnect from 10.42.8.26 port 62954:11: disconnected by user
+Oct 06 15:48:11 teaching-srv sshd[4148]: Disconnected from user grace 10.42.8.26 port 62954
+Oct 06 15:48:12 teaching-srv sshd[4148]: pam_unix(sshd:session): session closed for user grace
+Oct 06 15:51:05 teaching-srv sshd[4211]: Connection from 10.42.8.12 port 61867 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:51:07 teaching-srv sshd[4211]: Accepted password for backup from 10.42.8.12 port 61867 ssh2
+Oct 06 15:51:08 teaching-srv sshd[4211]: pam_unix(sshd:session): session opened for user backup(uid=998) by (uid=0)
+Oct 06 15:52:35 teaching-srv sshd[4517]: Connection from 10.42.8.89 port 37958 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:52:37 teaching-srv sshd[4517]: Failed password for charlie from 10.42.8.89 port 37958 ssh2
+Oct 06 15:52:44 teaching-srv sshd[4517]: Failed password for charlie from 10.42.8.89 port 37958 ssh2
+Oct 06 15:52:49 teaching-srv sshd[4517]: Accepted password for charlie from 10.42.8.89 port 37958 ssh2
+Oct 06 15:52:50 teaching-srv sshd[4517]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+Oct 06 15:53:29 teaching-srv sshd[4229]: Connection from 10.42.8.21 port 37763 on 10.42.0.10 port 22 rdomain ""
+Oct 06 15:53:31 teaching-srv sshd[4229]: Accepted publickey for fraser from 10.42.8.21 port 37763 ssh2: ED25519 SHA256:uC9jvOgY+j0QsDrtvtM156tX5FqdHMiKPxc9HyIIBEq
+Oct 06 15:53:32 teaching-srv sshd[4229]: pam_unix(sshd:session): session opened for user fraser(uid=1006) by (uid=0)
+Oct 06 15:55:04 teaching-srv sshd[4385]: Received disconnect from 10.42.8.31 port 45947:11: disconnected by user
+Oct 06 15:55:04 teaching-srv sshd[4385]: Disconnected from user charlie 10.42.8.31 port 45947
+Oct 06 15:55:05 teaching-srv sshd[4385]: pam_unix(sshd:session): session closed for user charlie
+Oct 06 15:57:13 teaching-srv sshd[4211]: Received disconnect from 10.42.8.12 port 61867:11: disconnected by user
+Oct 06 15:57:13 teaching-srv sshd[4211]: Disconnected from user backup 10.42.8.12 port 61867
+Oct 06 15:57:14 teaching-srv sshd[4211]: pam_unix(sshd:session): session closed for user backup
+Oct 06 15:57:26 teaching-srv sshd[4502]: Received disconnect from 192.0.2.81 port 42040:11: disconnected by user
+Oct 06 15:57:26 teaching-srv sshd[4502]: Disconnected from user eva 192.0.2.81 port 42040
+Oct 06 15:57:27 teaching-srv sshd[4502]: pam_unix(sshd:session): session closed for user eva
+Oct 06 16:02:49 teaching-srv sshd[4229]: Received disconnect from 10.42.8.21 port 37763:11: disconnected by user
+Oct 06 16:02:49 teaching-srv sshd[4229]: Disconnected from user fraser 10.42.8.21 port 37763
+Oct 06 16:02:50 teaching-srv sshd[4229]: pam_unix(sshd:session): session closed for user fraser
+Oct 06 16:03:29 teaching-srv sshd[4517]: Received disconnect from 10.42.8.89 port 37958:11: disconnected by user
+Oct 06 16:03:29 teaching-srv sshd[4517]: Disconnected from user charlie 10.42.8.89 port 37958
+Oct 06 16:03:30 teaching-srv sshd[4517]: pam_unix(sshd:session): session closed for user charlie

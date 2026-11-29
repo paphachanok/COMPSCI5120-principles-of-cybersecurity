@@ -1,0 +1,19 @@
+{
+  "case": "simulated release audit",
+  "manifest": [
+    {
+      "path": "src/compress.c",
+      "sha256": "known-good"
+    },
+    {
+      "path": "tests/files/locale.dat",
+      "sha256": "new",
+      "decoded_note": "build stage loads crypto_verify_hook before authentication"
+    },
+    {
+      "path": "README.md",
+      "sha256": "known-good"
+    }
+  ],
+  "observation": "SSH authentication latency increased after the update."
+}

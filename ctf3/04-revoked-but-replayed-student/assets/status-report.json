@@ -1,0 +1,22 @@
+{
+  "lab_time": "2026-10-20T12:00:00+00:00",
+  "note": "Synthetic lab snapshots: thisUpdate/nextUpdate are fixed; producedAt is fixture generation time.",
+  "responses": {
+    "cached-good.der": {
+      "status": "GOOD",
+      "serial": "465972201992790048629720734433227221705332919479",
+      "this_update": "2026-10-01T00:00:00+00:00",
+      "next_update": "2026-10-02T00:00:00+00:00",
+      "signed_by": "Teaching Root CA",
+      "produced_at": "2026-10-20T13:56:50+00:00"
+    },
+    "current-revoked.der": {
+      "status": "REVOKED",
+      "serial": "465972201992790048629720734433227221705332919479",
+      "this_update": "2026-10-20T00:00:00+00:00",
+      "next_update": "2026-10-21T00:00:00+00:00",
+      "signed_by": "Teaching Root CA",
+      "produced_at": "2026-10-20T13:56:50+00:00"
+    }
+  }
+}

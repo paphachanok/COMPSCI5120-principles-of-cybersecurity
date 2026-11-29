@@ -1,0 +1,9 @@
+{
+  "case": "simulated controller firmware review",
+  "pseudocode": "if location in restricted_sites and hours_since_service > 72: allow_movement = False",
+  "observed": {
+    "location": "independent-repair-west",
+    "hours_since_service": 96,
+    "diagnostics": "no mechanical fault"
+  }
+}

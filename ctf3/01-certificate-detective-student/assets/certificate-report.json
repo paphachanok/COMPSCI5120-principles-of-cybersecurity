@@ -1,0 +1,61 @@
+{
+  "lab_time": "2026-10-20T12:00:00+00:00",
+  "target_dns": "control.grid.example",
+  "trusted_root_sha256": "efd27b82949107926fce01fa26619b2cae533941e555effe011c05546d4c31a7",
+  "report_note": "Signer fingerprints are offline signature-verification results, not X.509 fields.",
+  "candidates": {
+    "A": {
+      "subject": "CN=control.grid.example",
+      "issuer": "CN=Teaching Root CA",
+      "dns_san": [
+        "control.grid.example"
+      ],
+      "not_before": "2025-01-01T00:00:00+00:00",
+      "not_after": "2031-01-01T00:00:00+00:00",
+      "verified_signer_sha256": "db885810ee0f46e7ca299a2f58b7df25b556f1097e24278f9d8976836b0d6491",
+      "certificate_sha256": "31cc285288315f81ca72a7a4e4c3f801f282dd08c1c6237b5ff9aa5a4fac0c10"
+    },
+    "B": {
+      "subject": "CN=control.grid.example",
+      "issuer": "CN=Teaching Root CA",
+      "dns_san": [
+        "control.grid.example"
+      ],
+      "not_before": "2025-01-01T00:00:00+00:00",
+      "not_after": "2026-10-10T00:00:00+00:00",
+      "verified_signer_sha256": "efd27b82949107926fce01fa26619b2cae533941e555effe011c05546d4c31a7",
+      "certificate_sha256": "48ed338628f5248cc0268f42646a20317295f74b620dced7113a9be6aa7858e2"
+    },
+    "C": {
+      "subject": "CN=control.grid.example",
+      "issuer": "CN=Teaching Root CA",
+      "dns_san": [
+        "billing.grid.example"
+      ],
+      "not_before": "2025-01-01T00:00:00+00:00",
+      "not_after": "2031-01-01T00:00:00+00:00",
+      "verified_signer_sha256": "efd27b82949107926fce01fa26619b2cae533941e555effe011c05546d4c31a7",
+      "certificate_sha256": "2382c30ad82019ea4ccca1894315b16146cba6146747c3a4fdb9c7f6426cb5c0"
+    },
+    "D": {
+      "subject": "CN=control.grid.example",
+      "issuer": "CN=Teaching Root CA",
+      "dns_san": [
+        "control.grid.example"
+      ],
+      "not_before": "2025-01-01T00:00:00+00:00",
+      "not_after": "2031-01-01T00:00:00+00:00",
+      "verified_signer_sha256": "efd27b82949107926fce01fa26619b2cae533941e555effe011c05546d4c31a7",
+      "certificate_sha256": "de1166ddd0fc2184f6d0012f1d4f3a12cf273a6198c7f1d2ba71e7f4ce7fb6bf"
+    },
+    "E": {
+      "subject": "CN=control.grid.example",
+      "issuer": "CN=Teaching Root CA",
+      "dns_san": [],
+      "not_before": "2025-01-01T00:00:00+00:00",
+      "not_after": "2031-01-01T00:00:00+00:00",
+      "verified_signer_sha256": "efd27b82949107926fce01fa26619b2cae533941e555effe011c05546d4c31a7",
+      "certificate_sha256": "18160d8c9a73a07c7ae3da508b92e56553b2220b4f4d6b2c64c7a9e117f3a66a"
+    }
+  }
+}
